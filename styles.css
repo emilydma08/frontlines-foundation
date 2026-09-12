@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', ui-serif, Georgia, serif;
+}
+
+/* --- Placeholder boxes (images / logos / video) --- */
+.placeholder {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ece6d8;
+  background-image:
+    repeating-linear-gradient(45deg, rgba(59, 79, 77, 0.06) 0px, rgba(59, 79, 77, 0.06) 1px, transparent 1px, transparent 12px);
+  border: 1px dashed #c9c0aa;
+  color: #7c7461;
+  overflow: hidden;
+}
+
+.placeholder-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8a8168;
+  font-weight: 600;
+}
+
+/* Hero background placeholder tag (kept subtle so hero copy stays legible) */
+.hero-bg-tag {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(2px);
+  border: 1px dashed #b9ae92;
+}
+
+/* --- Scroll reveal animations --- */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-scale {
+  opacity: 0;
+  transform: scale(0.96);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal-scale.is-visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Slide in from the side */
+.reveal-left,
+.reveal-right {
+  opacity: 0;
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal-left { transform: translateX(-36px); }
+.reveal-right { transform: translateX(36px); }
+
+.reveal-left.is-visible,
+.reveal-right.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Playful tilt-and-settle entrance */
+.reveal-rotate {
+  opacity: 0;
+  transform: rotate(-4deg) translateY(20px) scale(0.97);
+  transition: opacity 0.7s ease, transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal-rotate.is-visible {
+  opacity: 1;
+  transform: rotate(0deg) translateY(0) scale(1);
+}
+
+/* Bouncy pop-in, for stat numbers / pills / anything that should feel springy */
+.reveal-pop {
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity 0.5s ease, transform 0.65s cubic-bezier(0.34, 1.56, 0.64, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal-pop.is-visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Eyebrow labels draw an underline in after they fade up */
+.reveal-underline {
+  position: relative;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  transition-delay: var(--reveal-delay, 0ms);
+  padding-bottom: 0.6rem;
+}
+
+.reveal-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0;
+  background: currentColor;
+  opacity: 0.5;
+  transition: width 0.5s ease;
+  transition-delay: calc(var(--reveal-delay, 0ms) + 220ms);
+}
+
+.reveal-underline.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-underline.is-visible::after {
+  width: 2.25rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .reveal-scale, .reveal-left, .reveal-right, .reveal-rotate, .reveal-pop, .reveal-underline {
+    opacity: 1!important;
+    transform: none!important;
+    transition: none!important;
+  }
+  .reveal-underline::after {
+    width: 2.25rem!important;
+    transition: none!important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Header shadow transition on scroll */
+#site-header {
+  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+/* Count-up numbers get a tiny pop when revealed */
+.stat-number {
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* Pill filter/nav buttons — a little spring on hover, alternating tilt */
+.pill-btn {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.pill-btn:hover { transform: scale(1.06) rotate(-1.5deg); }
+.pill-btn:nth-child(even):hover { transform: scale(1.06) rotate(1.5deg); }
+
+/* Cards lift on hover; their placeholder box gets a gentle zoom */
+.lift-card { transition: transform 0.35s ease; }
+.lift-card:hover { transform: translateY(-6px); }
+.lift-card:hover .placeholder { transform: scale(1.03); }
+.placeholder { transition: transform 0.5s ease; }
+
+/* "Read more" style links — chevron nudges right on hover */
+.chevron-link .chevron { transition: transform 0.25s ease; display: inline-block; }
+.chevron-link:hover .chevron { transform: translateX(4px); }
+
+/* --- Profile modal (person cards) --- */
+#profile-modal .modal-backdrop {
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+#profile-modal .modal-panel {
+  opacity: 0;
+  transform: scale(0.92) translateY(16px);
+  transition: opacity 0.25s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+#profile-modal.is-open .modal-backdrop {
+  opacity: 1;
+}
+
+#profile-modal.is-open .modal-panel {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #profile-modal .modal-backdrop,
+  #profile-modal .modal-panel {
+    transition: none;
+  }
+}
+
+/* --- Contact form --- */
+.form-field {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.form-field:focus {
+  outline: none;
+  border-color: rgba(43, 89, 89, 0.5);
+  box-shadow: 0 0 0 3px rgba(43, 89, 89, 0.15);
+}
+
+#form-success {
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+#form-success.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #form-success { transition: none; }
+}

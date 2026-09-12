@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Get Involved — Frontlines Foundation</title>
+<link rel="stylesheet" href="styles.css" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          cream: {
+            50: '#fdfbf6',
+            100: '#f4efe4',
+            200: '#e8e1d1',
+          },
+          teal: {
+            700: '#3a6b6b',
+            800: '#2b5959',
+            900: '#1f3d3d',
+          },
+          ink: '#3f3d36',
+        },
+        fontFamily: {
+          serif: ['"Playfair Display"', 'Georgia', 'serif'],
+          sans: ['"Inter"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+<script src="script.js" defer></script>
+</head>
+<body class="bg-cream-50 text-ink font-sans antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header id="site-header" class="sticky top-0 z-50 bg-cream-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="w-12 h-12 rounded-full shrink-0">
+          <img src="images/logo.png">
+        </span>
+        <span class="flex flex-col leading-tight">
+          <span class="font-serif font-bold text-lg text-teal-800">Frontlines Foundation</span>
+          <span class="text-[0.6rem] tracking-[0.15em] uppercase text-ink/60">Digital Literacy &amp; Online Safety</span>
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
+        <a href="who-we-are.html" class="hover:text-teal-800 transition-colors">Who We Are</a>
+        <a href="get-involved.html" class="text-teal-800 font-semibold border-b-2 border-teal-800 pb-0.5">Get Involved</a>
+        <a href="contact.html" class="bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors">
+          Contact Us
+        </a>
+      </nav>
+
+      <button id="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu" class="md:hidden p-2 -mr-2 text-teal-800">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-nav" class="hidden md:hidden flex-col gap-4 px-6 pb-6 text-sm font-medium bg-cream-50">
+      <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
+      <a href="who-we-are.html" class="hover:text-teal-800 transition-colors">Who We Are</a>
+      <a href="get-involved.html" class="text-teal-800 font-semibold">Get Involved</a>
+      <a href="contact.html" class="inline-block bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors w-fit">
+        Contact Us
+      </a>
+    </div>
+  </header>
+
+  <div id="top"></div>
+
+  <!-- ============ PAGE INTRO ============ -->
+  <section class="bg-cream-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28">
+      <p class="reveal-underline text-xs tracking-[0.2em] uppercase text-teal-800/80 font-semibold mb-4">
+        Opportunities
+      </p>
+      <h1 class="reveal font-serif font-extrabold text-teal-800 text-4xl sm:text-5xl md:text-6xl leading-[1.05] max-w-2xl" data-delay="80">
+        Get Involved
+      </h1>
+      <p class="reveal text-ink/80 max-w-2xl mt-6 text-base leading-relaxed" data-delay="160">
+        From a trainee, to volunteers, to research fellows, all positions will work closely with the executive team to deliver impact in YOUR community.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ WAYS TO CONTRIBUTE ============ -->
+  <section class="bg-cream-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-start">
+      <h2 class="reveal-underline font-serif font-bold text-teal-800 text-3xl md:text-4xl">
+        Ways to contribute
+      </h2>
+      <div class="reveal-right text-ink/75 leading-relaxed space-y-4 text-[0.95rem]" data-delay="120">
+        <p>
+          We have plenty of options for you! From a trainee, to volunteers, to research fellows, all positions will work closely with the executive team to deliver impact in YOUR community. 
+        </p>
+        <p>
+          All positions come with a free digital safety training session, to get you started.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ROLE: DIGITAL SAFETY TRAINEE ============ -->
+  <section class="bg-cream-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-stretch">
+      <div class="reveal-left placeholder rounded-sm min-h-[280px]" data-delay="0">
+        <span class="placeholder-label">Image</span>
+      </div>
+
+      <div class="reveal-right bg-cream-50 border border-ink/10 rounded-sm shadow-sm p-8" data-delay="120">
+        <p class="text-xs tracking-[0.2em] uppercase text-ink/50 font-semibold mb-2">Volunteer Role</p>
+        <h3 class="font-serif font-bold text-teal-800 text-2xl mb-4">Digital Safety Trainee</h3>
+        <p class="text-ink/70 text-sm leading-relaxed mb-6">
+          As a Digital Safety Trainee, you’ll receive guided learning modules and curated resources on online privacy, scam detection, AI-powered misinformation, and more. This is a self-paced, foundational program designed for students who are passionate about digital safety but not yet ready to give public presentations.
+        </p>
+        <div class="border-t border-ink/10 pt-5 space-y-3 mb-7">
+          <div class="flex flex-wrap gap-x-3 text-sm">
+            <span class="text-teal-800 font-semibold w-28 shrink-0">Perfect for</span>
+            <span class="text-ink/65">students interested in cybersecurity, community impact, or technology who are just getting started.</span>
+          </div>
+          <div class="flex flex-wrap gap-x-3 text-sm">
+            <span class="text-teal-800 font-semibold w-28 shrink-0">Commitment</span>
+            <span class="text-ink/65">4&ndash;~1–2 hours/week, flexible</span>
+          </div>
+          <div class="flex flex-wrap gap-x-3 text-sm">
+            <span class="text-teal-800 font-semibold w-28 shrink-0">Perks</span>
+            <span class="text-ink/65">Certificate of Completion, early access to volunteering & fellowships</span>
+          </div>
+        </div>
+        <a href="contact.html" class="pill-btn inline-block bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-6 py-2.5 rounded-sm">
+          Apply Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ROLE: DIGITAL SAFETY VOLUNTEER ============ -->
+  <section class="bg-cream-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-stretch">
+      <div class="reveal-left bg-cream-50 border border-ink/10 rounded-sm shadow-sm p-8" data-delay="0">
+        <p class="text-xs tracking-[0.2em] uppercase text-ink/50 font-semibold mb-2">Volunteer Role</p>
+        <h3 class="font-serif font-bold text-teal-800 text-2xl mb-4">Digital Safety Volunteer</h3>
+        <p class="text-ink/70 text-sm leading-relaxed mb-6">
+           Volunteers are the frontlines of Frontlines. After completing a short orientation and digital safety training, you'll be equipped to lead presentations in your own community, like at schools, libraries, senior centers, or local events.
+        </p>
+        <div class="border-t border-ink/10 pt-5 space-y-3 mb-7">
+          <div class="flex flex-wrap gap-x-3 text-sm">
+            <span class="text-teal-800 font-semibold w-28 shrink-0">Perfect for</span>
+            <span class="text-ink/65">students interested in cybersecurity, community impact, or technology who are just getting started.</span>
+          </div>
+          <div class="flex flex-wrap gap-x-3 text-sm">
+            <span class="text-teal-800 font-semibold w-28 shrink-0">Commitment</span>
+            <span class="text-ink/65">2&ndash;3–4 hours/month</span>
+          </div>
+          <div class="flex flex-wrap gap-x-3 text-sm">
+            <span class="text-teal-800 font-semibold w-28 shrink-0">Perks</span>
+            <span class="text-ink/65">Volunteer certificate, leadership opportunities, potential UN event invitations</span>
+          </div>
+        </div>
+        <a href="contact.html" class="pill-btn inline-block bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-6 py-2.5 rounded-sm">
+          Apply Now
+        </a>
+      </div>
+
+      <div class="reveal-right placeholder rounded-sm min-h-[280px]" data-delay="120">
+        <span class="placeholder-label">Image</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ROLE: INTERNSHIP OPPORTUNITIES ============ -->
+  <section class="bg-cream-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-stretch">
+      <div class="reveal-left placeholder rounded-sm min-h-[280px]" data-delay="0">
+        <span class="placeholder-label">Image</span>
+      </div>
+
+      <div class="reveal-right bg-cream-50 border border-ink/10 rounded-sm shadow-sm p-8" data-delay="120">
+        <p class="text-xs tracking-[0.2em] uppercase text-ink/50 font-semibold mb-2">Internship</p>
+        <h3 class="font-serif font-bold text-teal-800 text-2xl mb-4">Internship Opportunities</h3>
+        <p class="text-ink/70 text-sm leading-relaxed mb-6">
+           Frontlines is always looking for driven students who want to contribute their time. We are currently accepting applications for the following positions.
+        </p>
+        <div class="border-t border-ink/10 pt-5 space-y-3 mb-7">
+          <div class="flex flex-wrap gap-x-3 text-sm">
+            <span class="text-teal-800 font-semibold w-32 shrink-0">Marketing</span>
+            <span class="text-ink/65">Support campaign design and social media content.</span>
+          </div>
+          <div class="flex flex-wrap gap-x-3 text-sm">
+            <span class="text-teal-800 font-semibold w-32 shrink-0">Outreach</span>
+            <span class="text-ink/65">Build partnerships with schools and local organizations.</span>
+          </div>
+        </div>
+        <a href="contact.html" class="pill-btn inline-block bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-6 py-2.5 rounded-sm">
+          Apply Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ START A LOCAL BRANCH ============ -->
+  <section class="bg-teal-800">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-16 md:py-20 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+      <div class="reveal-left" data-delay="0">
+        <h2 class="font-serif font-bold text-cream-50 text-2xl md:text-3xl mb-4">Get certified</h2>
+        <p class="text-cream-100/80 leading-relaxed max-w-md mb-5">
+          Placeholder text giving more information on the certification and why someone should get it
+        </p>
+      </div>
+      <a href="contact.html" class="reveal-pop pill-btn bg-cream-50 hover:bg-white text-teal-800 text-xs font-semibold tracking-wider uppercase px-6 py-3 rounded-sm shrink-0 self-start md:self-center" data-delay="150">
+        Start your Training
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="bg-cream-50">
+    <div class="max-w-4xl mx-auto px-6 lg:px-10 py-20 md:py-24 text-center">
+      <h2 class="reveal-rotate font-serif font-bold text-teal-800 text-3xl md:text-4xl mb-5">
+        Not seeing your skills listed?
+      </h2>
+      <p class="reveal text-ink/75 leading-relaxed max-w-xl mx-auto" data-delay="100">
+        Not seeing your skills listed? Pitch us! If you're a videographer, designer, data nerd, or something totally unexpected, we want to hear from you.
+      </p>
+      <div class="reveal-pop mt-9" data-delay="200">
+        <a href="contact.html" class="pill-btn bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-6 py-3 rounded-sm">
+          Contact Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="contact" class="bg-teal-800 text-cream-100">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 pt-16 pb-8">
+      <div class="grid md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-10">
+
+        <div>
+          <span class="w-12 h-12 rounded-full text-[0.55rem] leading-none text-center">
+            <img src="images/logo.png" class="w-12 h-12">
+          </span>
+          <p class="mt-4 text-sm text-cream-100/80">Digital literacy &amp; online safety</p>
+          <p class="text-sm text-cream-100/60">Charity ID: 39-3347665</p>
+        </div>
+
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Explore</p>
+          <ul class="space-y-3 text-sm text-cream-100/80">
+            <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="who-we-are.html" class="hover:text-white transition-colors">Who We Are</a></li>
+            <li><a href="impact.html" class="hover:text-white transition-colors">Our Impact</a></li>
+            <li><a href="get-involved.html" class="hover:text-white transition-colors">Get Involved</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Programs</p>
+          <ul class="space-y-3 text-sm text-cream-100/80">
+            <li><a href="impact.html#grassroots" class="hover:text-white transition-colors">Grassroots Orgs</a></li>
+            <li><a href="impact.html#research" class="hover:text-white transition-colors">Research</a></li>
+            <li><a href="impact.html#policy" class="hover:text-white transition-colors">Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Connect</p>
+          <ul class="space-y-3 text-sm text-cream-100/80">
+            <li><a href="#contact" class="hover:text-white transition-colors">Instagram</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">LinkedIn</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">Email Us</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="border-t border-white/15 mt-12 pt-6 flex flex-col sm:flex-row gap-3 items-center justify-between text-xs text-cream-100/60">
+        <p>&copy; 2026 Frontlines Foundation</p>
+        <div class="flex gap-6">
+          <a href="#" class="hover:text-white transition-colors">Privacy</a>
+          <a href="#" class="hover:text-white transition-colors">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

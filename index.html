@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Frontlines Foundation — Digital Literacy &amp; Online Safety</title>
+<link rel="stylesheet" href="styles.css" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          cream: {
+            50: '#fdfbf6',
+            100: '#f4efe4',
+            200: '#e8e1d1',
+          },
+          teal: {
+            700: '#3a6b6b',
+            800: '#2b5959',
+            900: '#1f3d3d',
+          },
+          ink: '#3f3d36',
+        },
+        fontFamily: {
+          serif: ['"Playfair Display"', 'Georgia', 'serif'],
+          sans: ['"Inter"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+<script src="script.js" defer></script>
+</head>
+<body class="bg-cream-50 text-ink font-sans antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header id="site-header" class="sticky top-0 z-50 bg-cream-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3">
+        <span class="w-12 h-12 rounded-full shrink-0">
+          <img src="images/logo.png">
+        </span>
+        <span class="flex flex-col leading-tight">
+          <span class="font-serif font-bold text-lg text-teal-800">Frontlines Foundation</span>
+          <span class="text-[0.6rem] tracking-[0.15em] uppercase text-ink/60">Digital Literacy &amp; Online Safety</span>
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
+        <a href="who-we-are.html" class="hover:text-teal-800 transition-colors">Who We Are</a>
+        <a href="get-involved.html" class="hover:text-teal-800 transition-colors">Get Involved</a>
+        <a href="contact.html" class="bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors">
+          Contact Us
+        </a>
+      </nav>
+
+      <button id="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu" class="md:hidden p-2 -mr-2 text-teal-800">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-nav" class="hidden md:hidden flex-col gap-4 px-6 pb-6 text-sm font-medium bg-cream-50">
+      <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
+      <a href="who-we-are.html" class="hover:text-teal-800 transition-colors">Who We Are</a>
+      <a href="get-involved.html" class="hover:text-teal-800 transition-colors">Get Involved</a>
+      <a href="contact.html" class="inline-block bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors w-fit">
+        Contact Us
+      </a>
+    </div>
+  </header>
+
+  <div id="top"></div>
+
+  <!-- ============ HERO ============ -->
+  <section class="relative bg-cream-200">
+    <div class="absolute inset-0">
+      <span class="w-[100vw] rounded-sm">
+        <img src="images/hero-banner.png" class="w-[100%]">
+      </span>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-10 py-24 md:py-32 z-1000">
+      <p class="reveal-underline text-xs tracking-[0.2em] uppercase text-teal-800/80 font-semibold mb-4">
+        Digital Literacy &amp; Online Safety
+      </p>
+      <h1 class="reveal font-serif font-extrabold text-teal-800 text-4xl sm:text-5xl md:text-6xl leading-[1.05] max-w-2xl" data-delay="80">
+        Frontlines Foundation
+      </h1>
+      <p class="reveal text-ink/80 max-w-lg mt-6 text-base leading-relaxed" data-delay="160">
+        Frontlines is a youth-led nonprofit driven by the belief that digital literacy is a basic right, and a powerful tool for protection.
+      </p>
+      <div class="reveal-pop flex flex-wrap items-center gap-4 mt-9" data-delay="280">
+        <a href="get-involved.html" class="pill-btn bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-6 py-3 rounded-sm">
+          Get Involved
+        </a>
+        <a href="impact.html" class="pill-btn border border-teal-800/50 hover:bg-teal-800 hover:text-white text-teal-800 text-xs font-semibold tracking-wider uppercase px-6 py-3 rounded-sm">
+          See Our Impact
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OUR MISSION ============ -->
+  <section id="our-mission" class="bg-cream-50">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 pt-32 pb-20 md:pt-40 md:pb-28 grid md:grid-cols-2 gap-10 items-center">      
+    <h2 class="reveal-underline font-serif font-bold text-teal-800 text-3xl md:text-4xl">
+        Our Mission
+      </h2>
+      <div class="reveal-right text-ink/75 leading-relaxed space-y-4 text-[0.95rem]" data-delay="120">
+        <p>
+          Our mission is to equip vulnerable communities with the knowledge they need to navigate emerging technologies safely. 
+        </p>
+        <p>
+          We follow a three branch model: Grassroots Education, Policy, and Research. 
+        </p>
+        <p>
+          Each branch works to bridge the digital divide, empowering communities vulnerable to online scams, and promoting digital literacy across generations. 
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT STARTED ============ -->
+  <section class="bg-cream-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28 grid md:grid-cols-2 gap-218 lg:gap-32 items-center">      
+      <div class="aspect-video rounded-sm">
+        <div class="scripps_iframe_embed" style="position:relative"><div style="display:block;width:100%;height:auto;padding-bottom:56.25%;"></div><iframe id="da-iframe" allowfullscale="" style="position:absolute;top:0;left:0;width:100%;height:100%;" border="0" height="100%" frameborder="0" webkitallowfullscreen="" allowfullscreen="" mozallowfullscreen="" scrolling="no" src="https://assets.scrippsdigital.com/cms/video/player.html?video=https://content.uplynk.com/20d50c9421b641cdb3e56fdb9e4d0a90.m3u8&mp4=https://cf.cdn.uplynk.com/ause1/slices/20d/dbe20997a7104511baed3a1f2e443baf/20d50c9421b641cdb3e56fdb9e4d0a90/20d50c9421b641cdb3e56fdb9e4d0a90_e.mp4&autoplay=false&purl=/coast-live/how-helping-family-helped-others-on-coast-live&ads.iu=/6088/ssp.wtkr/coast-live/how-helping-family-helped-others-on-coast-live&ads.proxy=1&poster=https://cf.cdn.uplynk.com/ause1/slices/20d/dbe20997a7104511baed3a1f2e443baf/20d50c9421b641cdb3e56fdb9e4d0a90/poster_05856192b9ff4520b3b69c2c669b6529.jpg&title=Frontline%20Foundationon%20Coast%20Live&kw=&contplay=*recent&mute=0&tags=Coast%20Live&section=Coast%20Live&cust_params=temp%3D%26weather%3D&host=wtkr.com&s=wtkr&env=production&ex=1" allow="autoplay; fullscreen"></iframe></div>
+      </div>
+
+      <div class="reveal-right" data-delay="120">
+        <p class="reveal-underline text-xs tracking-[0.2em] uppercase text-teal-800/80 font-semibold mb-3">Our Origin</p>
+        <h2 class="font-serif font-bold text-teal-800 text-3xl md:text-4xl mb-6">How it Started</h2>
+        <div class="text-ink/75 leading-relaxed space-y-4 text-[0.95rem]">
+          <p>
+            Frontlines Foundation began when our founder, Anshi Bhatt, noticed how people in her own community, especially elderly immigrants, were being left behind in the digital age. 
+          </p>
+          <p>
+            From fake government websites to AI-powered phone scams, the threats were evolving faster than public awareness. What started as one student offering digital safety workshops quickly grew as others resonated with the cause.
+          </p>
+          <p>
+            Today, Frontlines is a youth-led nonprofit driven by the belief that digital literacy is a basic right, and a powerful tool for protection.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OUR IMPACT ============ -->
+  <section id="impact-teaser" class="bg-cream-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28 grid md:grid-cols-2 gap-12 items-start">
+      <div class="reveal-left">
+        <h2 class="font-serif font-bold text-teal-800 text-3xl md:text-4xl mb-6">Our Impact</h2>
+        <p class="text-ink/75 leading-relaxed text-[0.95rem] max-w-sm">
+          Placeholder impact text summarizing the impact of Frontlines Foundation
+        </p>
+        <a href="impact.html" class="pill-btn inline-block mt-8 bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-6 py-3 rounded-sm">
+          View Our Work
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 gap-x-8 gap-y-10">
+        <div class="reveal-pop" data-delay="0">
+          <p class="count-up stat-number font-serif font-bold text-teal-800 text-4xl md:text-5xl">18k+</p>
+          <p class="text-ink/70 text-sm mt-3 leading-relaxed">
+            individuals educated through workshops and digital campaigns
+          </p>
+        </div>
+        <div class="reveal-pop" data-delay="100">
+          <p class="count-up stat-number font-serif font-bold text-teal-800 text-4xl md:text-5xl">3</p>
+          <p class="text-ink/70 text-sm mt-3 leading-relaxed">
+            academic papers published investigating  elderly fraud and digital illiteracy.
+          </p>
+        </div>
+        <div class="reveal-pop" data-delay="200">
+          <p class="count-up stat-number font-serif font-bold text-teal-800 text-4xl md:text-5xl">17</p>
+          <p class="text-ink/70 text-sm mt-3 leading-relaxed">
+            countries form our volunteer base, including the USA, UK, Australia, and Kenya
+          </p>
+        </div>
+        <div class="reveal-pop" data-delay="300">
+          <p class="count-up stat-number font-serif font-bold text-teal-800 text-4xl md:text-5xl">9</p>
+          <p class="text-ink/70 text-sm mt-3 leading-relaxed">
+            conferences presented at
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ IN THE NEWS ============ -->
+  <section class="bg-cream-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28">
+      <p class="reveal-underline text-xs tracking-[0.2em] uppercase text-teal-800/80 font-semibold mb-3">Press</p>
+      <h2 class="reveal font-serif font-bold text-teal-800 text-3xl md:text-4xl mb-12" data-delay="80">In the News</h2>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+
+        <article class="lift-card reveal-left" data-delay="0">
+          <div class="aspect-[4/3] rounded-sm mb-4">
+            <img src="images/media-1.png" class="w-[100%] h-[100%]">
+          </div>
+          <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">Virginian Pilot &middot; 07/29/2025</p>
+          <a href="https://www.pilotonline.com/2025/07/29/virginia-beach-teen-literacy-nonprofit/" target="_blank"><h3 class="font-serif font-bold text-teal-800 text-lg mb-2">Virginia Beach Teen Literacy Nonprofit</h3></a>
+        </article>
+
+        <article class="lift-card reveal-pop" data-delay="80">
+          <div class="aspect-[4/3] rounded-sm mb-4">
+            <img src="images/media-1.png" class="w-[100%] h-[100%]">
+          </div>
+          <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">Vital Voices &middot; 2026</p>
+          <a href="https://www.vitalvoices.org/fellow/anshi-bhatt/" target="_blank"><h3 class="font-serif font-bold text-teal-800 text-lg mb-2">Anshi Bhatt | 2026 Fellow</h3></a>
+        </article>
+
+        <article class="lift-card reveal-right" data-delay="160">
+          <div class="aspect-[4/3] rounded-sm mb-4">
+            <img src="images/media-1.png" class="w-[100%] h-[100%]">
+          </div>
+          <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">Coast Live &middot; 8/21/2025</p>
+          <a href="https://www.wtkr.com/coast-live/how-helping-family-helped-others-on-coast-live" target="_blank"><h3 class="font-serif font-bold text-teal-800 text-lg mb-2">How Helping Family Helped Others on Coast Live</h3></a>
+        </article>
+
+        <article class="lift-card reveal-left" data-delay="0">
+          <div class="aspect-[4/3] rounded-sm mb-4">
+            <img src="images/media-1.png" class="w-[100%] h-[100%]">
+          </div>
+          <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">ChatGPT Futures &middot; 2026</p>
+          <a href="https://chatgpt.com/futures/#frontlines-foundation" target="_blank"><h3 class="font-serif font-bold text-teal-800 text-lg mb-2">Helping 18K+ people avoid online scams</h3></a>
+        </article>
+
+        <article class="lift-card reveal-pop" data-delay="80">
+          <div class="aspect-[4/3] rounded-sm mb-4">
+            <img src="images/media-1.png" class="w-[100%] h-[100%]">
+          </div>
+          <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">Social Science Research Network &middot; 8/4/2025</p>
+          <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5377929" target="_blank"><h3 class="font-serif font-bold text-teal-800 text-lg mb-2">State-Level Strategies to Prevent Elder Fraud in the Age of AI</h3></a>
+        </article>
+
+        <article class="lift-card reveal-right" data-delay="160">
+          <div class="aspect-[4/3] rounded-sm mb-4">
+            <img src="images/media-1.png" class="w-[100%] h-[100%]">
+          </div>
+          <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">United Nations &middot; April 2025</p>
+          <a href="https://drive.google.com/file/d/19m4F_jWLHB2R_TKrMRZD4wPPmBBdf2Fh/view" target="_blank"><h3 class="font-serif font-bold text-teal-800 text-lg mb-2">ECOSOC Youth Forum</h3></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section id="get-involved-teaser" class="bg-cream-50">
+    <div class="max-w-4xl mx-auto px-6 lg:px-10 py-20 md:py-24 text-center">
+      <h2 class="reveal-rotate font-serif font-bold text-teal-800 text-3xl md:text-4xl mb-5">
+        Ready to get involved?
+      </h2>
+      <p class="reveal text-ink/75 leading-relaxed max-w-xl mx-auto" data-delay="100">
+        If you’re interested in collaborating, please provide your information, and we will contact you soon. We look forward to connecting with you.
+      </p>
+      <div class="reveal-pop flex flex-wrap items-center justify-center gap-4 mt-9" data-delay="200">
+        <a href="get-involved.html" class="pill-btn bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-6 py-3 rounded-sm">
+          Get Involved
+        </a>
+        <a href="contact.html" class="pill-btn border border-teal-800/50 hover:bg-teal-800 hover:text-white text-teal-800 text-xs font-semibold tracking-wider uppercase px-6 py-3 rounded-sm">
+          Contact Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="contact" class="bg-teal-800 text-cream-100">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 pt-16 pb-8">
+      <div class="grid md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-10">
+
+        <div>
+          <span class="w-12 h-12 rounded-full text-[0.55rem] leading-none text-center">
+            <img src="images/logo.png" class="w-12 h-12">
+          </span>
+          <p class="mt-4 text-sm text-cream-100/80">Digital literacy &amp; online safety</p>
+          <p class="text-sm text-cream-100/60">Charity ID: 39-3347665</p>
+        </div>
+
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Explore</p>
+          <ul class="space-y-3 text-sm text-cream-100/80">
+            <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="who-we-are.html" class="hover:text-white transition-colors">Who We Are</a></li>
+            <li><a href="impact.html" class="hover:text-white transition-colors">Our Impact</a></li>
+            <li><a href="get-involved.html" class="hover:text-white transition-colors">Get Involved</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Programs</p>
+          <ul class="space-y-3 text-sm text-cream-100/80">
+            <li><a href="impact.html#grassroots" class="hover:text-white transition-colors">Grassroots Orgs</a></li>
+            <li><a href="impact.html#research" class="hover:text-white transition-colors">Research</a></li>
+            <li><a href="impact.html#policy" class="hover:text-white transition-colors">Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Connect</p>
+          <ul class="space-y-3 text-sm text-cream-100/80">
+            <li><a href="#contact" class="hover:text-white transition-colors">Instagram</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">LinkedIn</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">Email Us</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="border-t border-white/15 mt-12 pt-6 flex flex-col sm:flex-row gap-3 items-center justify-between text-xs text-cream-100/60">
+        <p>&copy; 2026 Frontlines Foundation</p>
+        <div class="flex gap-6">
+          <a href="#" class="hover:text-white transition-colors">Privacy</a>
+          <a href="#" class="hover:text-white transition-colors">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Who We Are — Frontlines Foundation</title>
+<link rel="stylesheet" href="styles.css" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          cream: {
+            50: '#fdfbf6',
+            100: '#f4efe4',
+            200: '#e8e1d1',
+          },
+          teal: {
+            700: '#3a6b6b',
+            800: '#2b5959',
+            900: '#1f3d3d',
+          },
+          ink: '#3f3d36',
+        },
+        fontFamily: {
+          serif: ['"Playfair Display"', 'Georgia', 'serif'],
+          sans: ['"Inter"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+<script src="script.js" defer></script>
+</head>
+<body class="bg-cream-50 text-ink font-sans antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header id="site-header" class="sticky top-0 z-50 bg-cream-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="w-12 h-12 rounded-full shrink-0">
+          <img src="images/logo.png">
+        </span>
+        <span class="flex flex-col leading-tight">
+          <span class="font-serif font-bold text-lg text-teal-800">Frontlines Foundation</span>
+          <span class="text-[0.6rem] tracking-[0.15em] uppercase text-ink/60">Digital Literacy &amp; Online Safety</span>
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
+        <a href="who-we-are.html" class="text-teal-800 font-semibold border-b-2 border-teal-800 pb-0.5">Who We Are</a>
+        <a href="get-involved.html" class="hover:text-teal-800 transition-colors">Get Involved</a>
+        <a href="contact.html" class="bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors">
+          Contact Us
+        </a>
+      </nav>
+
+      <button id="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu" class="md:hidden p-2 -mr-2 text-teal-800">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-nav" class="hidden md:hidden flex-col gap-4 px-6 pb-6 text-sm font-medium bg-cream-50">
+      <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
+      <a href="who-we-are.html" class="text-teal-800 font-semibold">Who We Are</a>
+      <a href="get-involved.html" class="hover:text-teal-800 transition-colors">Get Involved</a>
+      <a href="contact.html" class="inline-block bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors w-fit">
+        Contact Us
+      </a>
+    </div>
+  </header>
+
+  <div id="top"></div>
+
+  <!-- ============ PAGE INTRO ============ -->
+  <section class="bg-cream-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28">
+      <p class="reveal-underline text-xs tracking-[0.2em] uppercase text-teal-800/80 font-semibold mb-4">
+        The Team
+      </p>
+      <h1 class="reveal font-serif font-extrabold text-teal-800 text-4xl sm:text-5xl md:text-6xl leading-[1.05] max-w-2xl" data-delay="80">
+        Who We Are
+      </h1>
+      <p class="reveal text-ink/80 max-w-2xl mt-6 text-base leading-relaxed" data-delay="160">
+        Our work at Frontlines Foundation wouldn&rsquo;t be possible without the dedication of our other incredible volunteers, research fellows, interns, and advocates across the United States and around the world.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ OUR STORY ============ -->
+  <section class="bg-cream-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-start">
+      <h2 class="reveal-underline font-serif font-bold text-teal-800 text-3xl md:text-4xl">
+        Our story
+      </h2>
+      <div class="reveal-right text-ink/75 leading-relaxed space-y-4 text-[0.95rem]" data-delay="120">
+        <p>
+          Placeholder paragraph giving additional context on the work that Frontlines Foundation does, across the three branches. Additional placeholder content.
+        </p>
+        <p>
+          Placeholder paragraph giving additional context on the work that Frontlines Foundation does, across the three branches.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LEADERSHIP TEAM ============ -->
+  <section class="bg-cream-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28">
+      <p class="reveal-underline text-xs tracking-[0.2em] uppercase text-teal-800/80 font-semibold mb-4">
+        Leadership
+      </p>
+      <h2 class="reveal font-serif font-bold text-teal-800 text-3xl md:text-4xl mb-4" data-delay="60">
+        Leadership Team
+      </h2>
+      <p class="reveal text-ink/75 leading-relaxed max-w-xl mb-14" data-delay="120">
+        Frontlines Foundation wouldn't be possible without the efforts of our amazing leadership team!
+      </p>
+
+      <p class="text-xs text-ink/40 mb-6 md:hidden">Tap a card to read more.</p>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-12">
+
+        <!-- 10 leadership cards, 4 / 4 / 2 -->
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-left" data-delay="0"
+          data-name="Anshi Bhatt" data-title="Founder & Chief Executive Officer"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Anshi Bhatt</p>
+          <p class="text-ink/60 text-sm">Founder & Chief Executive Officer</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-pop" data-delay="80"
+          data-name="Nilufer Karahan" data-title="Chief Operating Officer"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Nilufer Karahan</p>
+          <p class="text-ink/60 text-sm">Chief Operating Officer</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-right" data-delay="160"
+          data-name="Aniketh Koneru" data-title="Chief Marketing Officer"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Aniketh Koneru</p>
+          <p class="text-ink/60 text-sm">Chief Marketing Officer</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-pop" data-delay="240"
+          data-name="Rithika Pendurthi" data-title="Co-Marketing Officer"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Rithika Pendurthi</p>
+          <p class="text-ink/60 text-sm">Co-Marketing Officer</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-left" data-delay="0"
+          data-name="Name" data-title="Title"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Name</p>
+          <p class="text-ink/60 text-sm">Title</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-pop" data-delay="80"
+          data-name="Name" data-title="Title"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Name</p>
+          <p class="text-ink/60 text-sm">Title</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-right" data-delay="160"
+          data-name="Name" data-title="Title"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Name</p>
+          <p class="text-ink/60 text-sm">Title</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-pop" data-delay="240"
+          data-name="Name" data-title="Title"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Name</p>
+          <p class="text-ink/60 text-sm">Title</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-left" data-delay="0"
+          data-name="Name" data-title="Title"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Name</p>
+          <p class="text-ink/60 text-sm">Title</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-pop" data-delay="80"
+          data-name="Name" data-title="Title"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Name</p>
+          <p class="text-ink/60 text-sm">Title</p>
+        </button>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ POLICY FELLOWS ============ -->
+  <section class="bg-cream-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28">
+      <p class="reveal-underline text-xs tracking-[0.2em] uppercase text-teal-800/80 font-semibold mb-4">
+        Fellowship
+      </p>
+      <h2 class="reveal font-serif font-bold text-teal-800 text-3xl md:text-4xl mb-4" data-delay="60">
+        Policy Fellows
+      </h2>
+      <p class="reveal text-ink/75 leading-relaxed max-w-xl mb-14" data-delay="120">
+        Our policy fellows do placeholder fill in with their actual role
+      </p>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-12">
+
+        <!-- 9 policy fellow cards, 4 / 4 / 1 -->
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-left" data-delay="0"
+          data-name="Name" data-title="Title"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Name</p>
+          <p class="text-ink/60 text-sm">Title</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-pop" data-delay="80"
+          data-name="Name" data-title="Title"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Name</p>
+          <p class="text-ink/60 text-sm">Title</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-right" data-delay="160"
+          data-name="Name" data-title="Title"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Name</p>
+          <p class="text-ink/60 text-sm">Title</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-pop" data-delay="240"
+          data-name="Name" data-title="Title"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Name</p>
+          <p class="text-ink/60 text-sm">Title</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-left" data-delay="0"
+          data-name="Name" data-title="Title"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Name</p>
+          <p class="text-ink/60 text-sm">Title</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-pop" data-delay="80"
+          data-name="Name" data-title="Title"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Name</p>
+          <p class="text-ink/60 text-sm">Title</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-right" data-delay="160"
+          data-name="Name" data-title="Title"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Name</p>
+          <p class="text-ink/60 text-sm">Title</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-pop" data-delay="240"
+          data-name="Name" data-title="Title"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Name</p>
+          <p class="text-ink/60 text-sm">Title</p>
+        </button>
+
+        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-left" data-delay="0"
+          data-name="Name" data-title="Title"
+          data-bio="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+          data-linkedin="#" data-email="name@example.org">
+          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
+            <span class="placeholder-label">Image</span>
+            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
+              View Bio
+            </span>
+          </div>
+          <p class="font-serif font-bold text-teal-800">Name</p>
+          <p class="text-ink/60 text-sm">Title</p>
+        </button>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="contact" class="bg-teal-800 text-cream-100">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 pt-16 pb-8">
+      <div class="grid md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-10">
+
+        <div>
+          <span class="w-12 h-12 rounded-full text-[0.55rem] leading-none text-center">
+            <img src="images/logo.png" class="w-12 h-12">
+          </span>
+          <p class="mt-4 text-sm text-cream-100/80">Digital literacy &amp; online safety</p>
+          <p class="text-sm text-cream-100/60">Charity ID: 39-3347665</p>
+        </div>
+
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Explore</p>
+          <ul class="space-y-3 text-sm text-cream-100/80">
+            <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="who-we-are.html" class="hover:text-white transition-colors">Who We Are</a></li>
+            <li><a href="impact.html" class="hover:text-white transition-colors">Our Impact</a></li>
+            <li><a href="get-involved.html" class="hover:text-white transition-colors">Get Involved</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Programs</p>
+          <ul class="space-y-3 text-sm text-cream-100/80">
+            <li><a href="impact.html#grassroots" class="hover:text-white transition-colors">Grassroots Orgs</a></li>
+            <li><a href="impact.html#research" class="hover:text-white transition-colors">Research</a></li>
+            <li><a href="impact.html#policy" class="hover:text-white transition-colors">Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Connect</p>
+          <ul class="space-y-3 text-sm text-cream-100/80">
+            <li><a href="#contact" class="hover:text-white transition-colors">Instagram</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">LinkedIn</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">Email Us</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="border-t border-white/15 mt-12 pt-6 flex flex-col sm:flex-row gap-3 items-center justify-between text-xs text-cream-100/60">
+        <p>&copy; 2026 Frontlines Foundation</p>
+        <div class="flex gap-6">
+          <a href="#" class="hover:text-white transition-colors">Privacy</a>
+          <a href="#" class="hover:text-white transition-colors">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ PROFILE MODAL ============ -->
+  <div id="profile-modal" class="hidden fixed inset-0 z-[100] items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+    <div class="modal-backdrop absolute inset-0 bg-ink/50 backdrop-blur-sm"></div>
+    <div class="modal-panel relative bg-cream-50 w-full max-w-lg rounded-md shadow-2xl p-8 max-h-[85vh] overflow-y-auto">
+      <button type="button" data-modal-close aria-label="Close" class="absolute top-4 right-4 text-ink/40 hover:text-teal-800 transition-colors">
+        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="placeholder w-20 h-20 rounded-full mb-5 text-[0.55rem]">
+        <span class="placeholder-label">Image</span>
+      </div>
+
+      <h3 id="modal-name" data-field="name" class="font-serif font-bold text-teal-800 text-2xl mb-1"></h3>
+      <p data-field="title" class="text-ink/50 text-xs tracking-wide uppercase mb-5"></p>
+      <p data-field="bio" class="text-ink/75 leading-relaxed text-[0.95rem] mb-7"></p>
+
+      <div class="flex flex-wrap gap-3">
+        <a data-field="linkedin" href="#" target="_blank" rel="noopener" class="pill-btn inline-flex items-center gap-2 border border-teal-800/50 text-teal-800 text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm hover:bg-teal-800 hover:text-white">
+          <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/>
+          </svg>
+          LinkedIn
+        </a>
+        <a data-field="email" href="#" class="pill-btn inline-flex items-center gap-2 bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm">
+          <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+          Email
+        </a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

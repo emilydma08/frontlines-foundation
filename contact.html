@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact Us — Frontlines Foundation</title>
+<link rel="stylesheet" href="styles.css" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          cream: {
+            50: '#fdfbf6',
+            100: '#f4efe4',
+            200: '#e8e1d1',
+          },
+          teal: {
+            700: '#3a6b6b',
+            800: '#2b5959',
+            900: '#1f3d3d',
+          },
+          ink: '#3f3d36',
+        },
+        fontFamily: {
+          serif: ['"Playfair Display"', 'Georgia', 'serif'],
+          sans: ['"Inter"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+<script src="script.js" defer></script>
+</head>
+<body class="bg-cream-50 text-ink font-sans antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header id="site-header" class="sticky top-0 z-50 bg-cream-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="w-12 h-12 rounded-full shrink-0">
+          <img src="images/logo.png">
+        </span>
+        <span class="flex flex-col leading-tight">
+          <span class="font-serif font-bold text-lg text-teal-800">Frontlines Foundation</span>
+          <span class="text-[0.6rem] tracking-[0.15em] uppercase text-ink/60">Digital Literacy &amp; Online Safety</span>
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
+        <a href="who-we-are.html" class="hover:text-teal-800 transition-colors">Who We Are</a>
+        <a href="get-involved.html" class="hover:text-teal-800 transition-colors">Get Involved</a>
+        <a href="contact.html" class="bg-teal-900 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm">
+          Contact Us
+        </a>
+      </nav>
+
+      <button id="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu" class="md:hidden p-2 -mr-2 text-teal-800">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-nav" class="hidden md:hidden flex-col gap-4 px-6 pb-6 text-sm font-medium bg-cream-50">
+      <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
+      <a href="who-we-are.html" class="hover:text-teal-800 transition-colors">Who We Are</a>
+      <a href="get-involved.html" class="hover:text-teal-800 transition-colors">Get Involved</a>
+      <a href="contact.html" class="inline-block bg-teal-900 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm w-fit">
+        Contact Us
+      </a>
+    </div>
+  </header>
+
+  <div id="top"></div>
+
+  <!-- ============ PAGE INTRO ============ -->
+  <section class="bg-cream-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28">
+      <p class="reveal-underline text-xs tracking-[0.2em] uppercase text-teal-800/80 font-semibold mb-4">
+        Get in Touch
+      </p>
+      <h1 class="reveal font-serif font-extrabold text-teal-800 text-4xl sm:text-5xl md:text-6xl leading-[1.05] max-w-2xl" data-delay="80">
+        Contact Us
+      </h1>
+      <p class="reveal text-ink/80 max-w-2xl mt-6 text-base leading-relaxed" data-delay="160">
+        Interested in working together? Fill out some info and we will be in touch shortly. We can&rsquo;t wait to hear from you!
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ FORM + INFO ============ -->
+  <section class="bg-cream-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28 grid md:grid-cols-[1.4fr_1fr] gap-14 items-start">
+
+      <div class="reveal-left" data-delay="0">
+        <h2 class="reveal-underline font-serif font-bold text-teal-800 text-2xl md:text-3xl mb-8">
+          Send us a message
+        </h2>
+
+        <form id="contact-form" action="https://usebasin.com/f/f8226aac10e3" method="post" class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="name" class="block text-sm font-semibold text-ink mb-1.5">Name</label>
+              <input type="text" id="name" name="name" placeholder="Full name" autocomplete="name"
+                class="form-field w-full border border-ink/15 rounded-sm bg-cream-50 px-4 py-2.5 text-sm placeholder:text-ink/40" />
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-semibold text-ink mb-1.5">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email"
+                class="form-field w-full border border-ink/15 rounded-sm bg-cream-50 px-4 py-2.5 text-sm placeholder:text-ink/40" />
+            </div>
+          </div>
+
+          <div>
+            <label for="organization" class="block text-sm font-semibold text-ink mb-1.5">Organization (optional)</label>
+            <input type="text" id="organization" name="organization" placeholder="School, nonprofit, agency"
+              class="form-field w-full border border-ink/15 rounded-sm bg-cream-50 px-4 py-2.5 text-sm placeholder:text-ink/40" />
+          </div>
+
+          <div>
+            <label for="topic" class="block text-sm font-semibold text-ink mb-1.5">I&rsquo;m reaching out about</label>
+            <select id="topic" name="topic"
+              class="form-field w-full border border-ink/15 rounded-sm bg-cream-50 px-4 py-2.5 text-sm text-ink/70">
+              <option value="" disabled selected hidden>Select a topic</option>
+              <option value="general">General inquiry</option>
+              <option value="press">Press &amp; media</option>
+              <option value="partnership">Partnership</option>
+              <option value="volunteering">Volunteering</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="message" class="block text-sm font-semibold text-ink mb-1.5">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us a bit about what you need"
+              class="form-field w-full border border-ink/15 rounded-sm bg-cream-50 px-4 py-2.5 text-sm placeholder:text-ink/40 resize-y"></textarea>
+          </div>
+
+          <div class="flex items-center gap-4 pt-1">
+            <button type="submit" class="pill-btn bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-6 py-3 rounded-sm">
+              Send Message
+            </button>
+            <p id="form-success" class="hidden text-sm text-teal-800 font-medium">
+              Thanks &mdash; we&rsquo;ll be in touch soon!
+            </p>
+          </div>
+        </form>
+      </div>
+
+      <div class="reveal-right bg-cream-200 rounded-sm p-8 space-y-6" data-delay="120">
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-teal-800/70 font-semibold mb-1.5">General Inquiries</p>
+          <a href="mailto:placeholder@email.org" class="text-teal-800 hover:text-teal-700 transition-colors text-sm">
+            placeholder@email.org
+          </a>
+        </div>
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-teal-800/70 font-semibold mb-1.5">Press &amp; Media</p>
+          <a href="mailto:placeholder@email.org" class="text-teal-800 hover:text-teal-700 transition-colors text-sm">
+            placeholder@email.org
+          </a>
+        </div>
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-teal-800/70 font-semibold mb-1.5">Partnerships</p>
+          <a href="mailto:placeholder@email.org" class="text-teal-800 hover:text-teal-700 transition-colors text-sm">
+            placeholder@email.org
+          </a>
+        </div>
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-ink/50 font-semibold mb-1.5">Mailing Address</p>
+          <p class="text-ink/70 text-sm leading-relaxed">
+            1725 Lower Church Ct,<br />
+            Virginia Beach, VA 23455
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="contact" class="bg-teal-800 text-cream-100">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 pt-16 pb-8">
+      <div class="grid md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-10">
+
+        <div>
+          <span class="w-12 h-12 rounded-full text-[0.55rem] leading-none text-center">
+            <img src="images/logo.png" class="w-12 h-12">
+          </span>
+          <p class="mt-4 text-sm text-cream-100/80">Digital literacy &amp; online safety</p>
+          <p class="text-sm text-cream-100/60">Charity ID: 39-3347665</p>
+        </div>
+
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Explore</p>
+          <ul class="space-y-3 text-sm text-cream-100/80">
+            <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="who-we-are.html" class="hover:text-white transition-colors">Who We Are</a></li>
+            <li><a href="impact.html" class="hover:text-white transition-colors">Our Impact</a></li>
+            <li><a href="get-involved.html" class="hover:text-white transition-colors">Get Involved</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Programs</p>
+          <ul class="space-y-3 text-sm text-cream-100/80">
+            <li><a href="impact.html#grassroots" class="hover:text-white transition-colors">Grassroots Orgs</a></li>
+            <li><a href="impact.html#research" class="hover:text-white transition-colors">Research</a></li>
+            <li><a href="impact.html#policy" class="hover:text-white transition-colors">Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Connect</p>
+          <ul class="space-y-3 text-sm text-cream-100/80">
+            <li><a href="#contact" class="hover:text-white transition-colors">Instagram</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">LinkedIn</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">Email Us</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="border-t border-white/15 mt-12 pt-6 flex flex-col sm:flex-row gap-3 items-center justify-between text-xs text-cream-100/60">
+        <p>&copy; 2026 Frontlines Foundation</p>
+        <div class="flex gap-6">
+          <a href="#" class="hover:text-white transition-colors">Privacy</a>
+          <a href="#" class="hover:text-white transition-colors">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
