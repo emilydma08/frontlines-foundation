@@ -80,14 +80,26 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* ---------- Header shadow on scroll ---------- */
+  /* ---------- Header: inset floating pill at top, full-bleed bar on scroll ---------- */
   const header = document.getElementById('site-header');
+  const headerInner = document.getElementById('site-header-inner');
+
+  // At the very top: header sits inset from the viewport edges with rounded
+  // corners and a translucent, blurred background (the "floating card" look).
+  const TOP_HEADER_CLASSES = ['pt-3', 'px-3', 'md:pt-4', 'md:px-4'];
+  const TOP_INNER_CLASSES = ['rounded-2xl', 'bg-cream-50/85', 'backdrop-blur-md', 'shadow-sm', 'ring-1', 'ring-ink/10'];
+
+  // Once scrolled: header snaps to a solid, full-width, square-cornered bar.
+  const SCROLLED_HEADER_CLASSES = ['pt-0', 'px-0'];
+  const SCROLLED_INNER_CLASSES = ['rounded-none', 'bg-cream-50/95', 'backdrop-blur', 'shadow-md'];
+
   const onScroll = () => {
-    if (window.scrollY > 8) {
-      header.classList.add('shadow-md', 'bg-cream-50/95', 'backdrop-blur');
-    } else {
-      header.classList.remove('shadow-md', 'bg-cream-50/95', 'backdrop-blur');
-    }
+    if (!header || !headerInner) return;
+    const scrolled = window.scrollY > 8;
+    header.classList.remove(...(scrolled ? TOP_HEADER_CLASSES : SCROLLED_HEADER_CLASSES));
+    header.classList.add(...(scrolled ? SCROLLED_HEADER_CLASSES : TOP_HEADER_CLASSES));
+    headerInner.classList.remove(...(scrolled ? TOP_INNER_CLASSES : SCROLLED_INNER_CLASSES));
+    headerInner.classList.add(...(scrolled ? SCROLLED_INNER_CLASSES : TOP_INNER_CLASSES));
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();

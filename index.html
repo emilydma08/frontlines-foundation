@@ -36,41 +36,43 @@
 <body class="bg-cream-50 text-ink font-sans antialiased">
 
   <!-- ============ HEADER ============ -->
-  <header id="site-header" class="sticky top-0 z-50 bg-cream-50">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between">
-      <a href="#top" class="flex items-center gap-3">
-        <span class="w-12 h-12 rounded-full shrink-0">
-          <img src="images/logo.png">
-        </span>
-        <span class="flex flex-col leading-tight">
-          <span class="font-serif font-bold text-lg text-teal-800">Frontlines Foundation</span>
-          <span class="text-[0.6rem] tracking-[0.15em] uppercase text-ink/60">Digital Literacy &amp; Online Safety</span>
-        </span>
-      </a>
+  <header id="site-header" class="sticky top-0 z-50 pt-3 px-3 md:pt-4 md:px-4 transition-[padding] duration-300">
+    <div id="site-header-inner" class="max-w-7xl mx-auto rounded-2xl bg-cream-50/85 backdrop-blur-md shadow-sm ring-1 ring-ink/10 transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between">
+        <a href="#top" class="flex items-center gap-3">
+          <span class="w-12 h-12 rounded-full shrink-0">
+            <img src="images/logo.png">
+          </span>
+          <span class="flex flex-col leading-tight">
+            <span class="font-serif font-bold text-lg text-teal-800">Frontlines Foundation</span>
+            <span class="text-[0.6rem] tracking-[0.15em] uppercase text-ink/60">Digital Literacy &amp; Online Safety</span>
+          </span>
+        </a>
 
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+          <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
+          <a href="who-we-are.html" class="hover:text-teal-800 transition-colors">Who We Are</a>
+          <a href="get-involved.html" class="hover:text-teal-800 transition-colors">Get Involved</a>
+          <a href="contact.html" class="bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors">
+            Contact Us
+          </a>
+        </nav>
+
+        <button id="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu" class="md:hidden p-2 -mr-2 text-teal-800">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="mobile-nav" class="hidden md:hidden flex-col gap-4 px-6 pb-6 text-sm font-medium">
         <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
         <a href="who-we-are.html" class="hover:text-teal-800 transition-colors">Who We Are</a>
         <a href="get-involved.html" class="hover:text-teal-800 transition-colors">Get Involved</a>
-        <a href="contact.html" class="bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors">
+        <a href="contact.html" class="inline-block bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors w-fit">
           Contact Us
         </a>
-      </nav>
-
-      <button id="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu" class="md:hidden p-2 -mr-2 text-teal-800">
-        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-        </svg>
-      </button>
-    </div>
-
-    <div id="mobile-nav" class="hidden md:hidden flex-col gap-4 px-6 pb-6 text-sm font-medium bg-cream-50">
-      <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
-      <a href="who-we-are.html" class="hover:text-teal-800 transition-colors">Who We Are</a>
-      <a href="get-involved.html" class="hover:text-teal-800 transition-colors">Get Involved</a>
-      <a href="contact.html" class="inline-block bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors w-fit">
-        Contact Us
-      </a>
+      </div>
     </div>
   </header>
 
@@ -85,9 +87,6 @@
     </div>
 
     <div class="relative max-w-7xl mx-auto px-6 lg:px-10 py-24 md:py-32 z-1000">
-      <p class="reveal-underline text-xs tracking-[0.2em] uppercase text-teal-800/80 font-semibold mb-4">
-        Digital Literacy &amp; Online Safety
-      </p>
       <h1 class="reveal font-serif font-extrabold text-teal-800 text-4xl sm:text-5xl md:text-6xl leading-[1.05] max-w-2xl" data-delay="80">
         Frontlines Foundation
       </h1>
@@ -105,9 +104,8 @@
     </div>
   </section>
 
-  <!-- ============ OUR MISSION ============ -->
   <section id="our-mission" class="bg-cream-50">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10 pt-32 pb-20 md:pt-40 md:pb-28 grid md:grid-cols-2 gap-10 items-center">      
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 mt-28 md:py-28 grid md:grid-cols-2 gap-10 items-center">
     <h2 class="reveal-underline font-serif font-bold text-teal-800 text-3xl md:text-4xl">
         Our Mission
       </h2>
@@ -171,21 +169,21 @@
           </p>
         </div>
         <div class="reveal-pop" data-delay="100">
-          <p class="count-up stat-number font-serif font-bold text-teal-800 text-4xl md:text-5xl">3</p>
+          <p class="count-up stat-number font-serif font-bold text-teal-800 text-4xl md:text-5xl">1</p>
           <p class="text-ink/70 text-sm mt-3 leading-relaxed">
-            academic papers published investigating  elderly fraud and digital illiteracy.
+            bill signed into law
           </p>
         </div>
         <div class="reveal-pop" data-delay="200">
-          <p class="count-up stat-number font-serif font-bold text-teal-800 text-4xl md:text-5xl">17</p>
+          <p class="count-up stat-number font-serif font-bold text-teal-800 text-4xl md:text-5xl">400k+</p>
           <p class="text-ink/70 text-sm mt-3 leading-relaxed">
-            countries form our volunteer base, including the USA, UK, Australia, and Kenya
+            people impacted
           </p>
         </div>
         <div class="reveal-pop" data-delay="300">
-          <p class="count-up stat-number font-serif font-bold text-teal-800 text-4xl md:text-5xl">9</p>
+          <p class="count-up stat-number font-serif font-bold text-teal-800 text-4xl md:text-5xl">8</p>
           <p class="text-ink/70 text-sm mt-3 leading-relaxed">
-            conferences presented at
+            countries reached
           </p>
         </div>
       </div>
@@ -213,7 +211,7 @@
             <img src="images/media-1.png" class="w-[100%] h-[100%]">
           </div>
           <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">Vital Voices &middot; 2026</p>
-          <a href="https://www.vitalvoices.org/fellow/anshi-bhatt/" target="_blank"><h3 class="font-serif font-bold text-teal-800 text-lg mb-2">Anshi Bhatt | 2026 Fellow</h3></a>
+          <a href="https://www.vitalvoices.org/fellow/anshi-bhatt/" target="_blank"><h3 class="font-serif font-bold text-teal-800 text-lg mb-2">Frontlines Foundation | 2026 Fellowship</h3></a>
         </article>
 
         <article class="lift-card reveal-right" data-delay="160">
@@ -263,7 +261,7 @@
       </p>
       <div class="reveal-pop flex flex-wrap items-center justify-center gap-4 mt-9" data-delay="200">
         <a href="get-involved.html" class="pill-btn bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-6 py-3 rounded-sm">
-          Get Involved
+          See Opportunities
         </a>
         <a href="contact.html" class="pill-btn border border-teal-800/50 hover:bg-teal-800 hover:text-white text-teal-800 text-xs font-semibold tracking-wider uppercase px-6 py-3 rounded-sm">
           Contact Us
@@ -296,7 +294,7 @@
         </div>
 
         <div>
-          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Programs</p>
+          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Branches</p>
           <ul class="space-y-3 text-sm text-cream-100/80">
             <li><a href="impact.html#grassroots" class="hover:text-white transition-colors">Grassroots Orgs</a></li>
             <li><a href="impact.html#research" class="hover:text-white transition-colors">Research</a></li>

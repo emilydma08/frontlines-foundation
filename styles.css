@@ -163,9 +163,13 @@ body {
   }
 }
 
-/* Header shadow transition on scroll */
+/* Header: smooth transition between the inset "floating" state at the top
+   of the page and the full-bleed solid bar once scrolled. */
 #site-header {
-  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+  transition: padding 0.3s ease;
+}
+#site-header-inner {
+  transition: border-radius 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease, backdrop-filter 0.3s ease;
 }
 
 /* Count-up numbers get a tiny pop when revealed */
