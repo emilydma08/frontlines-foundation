@@ -133,7 +133,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const titleEl = modal.querySelector('[data-field="title"]');
     const bioEl = modal.querySelector('[data-field="bio"]');
     const linkedinEl = modal.querySelector('[data-field="linkedin"]');
-    const emailEl = modal.querySelector('[data-field="email"]');
     const closeBtn = modal.querySelector('[data-modal-close]');
     let lastFocused = null;
     let closeTimer = null;
@@ -145,7 +144,6 @@ document.addEventListener('DOMContentLoaded', () => {
       titleEl.textContent = card.dataset.title || '';
       bioEl.textContent = card.dataset.bio || '';
       linkedinEl.href = card.dataset.linkedin || '#';
-      emailEl.href = card.dataset.email ? `mailto:${card.dataset.email}` : '#';
       modal.classList.remove('hidden');
       modal.classList.add('flex');
       document.body.classList.add('overflow-hidden');

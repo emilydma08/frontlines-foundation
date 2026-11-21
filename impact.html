@@ -77,23 +77,25 @@
   <div id="top"></div>
 
   <!-- ============ PAGE INTRO ============ -->
-  <section class="bg-cream-200">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28">
-      <p class="reveal-underline text-xs tracking-[0.2em] uppercase text-teal-800/80 font-semibold mb-4">
+  <section class="relative bg-cream-200 h-[75vh]">
+    <div class="absolute inset-0">
+      <img src="images/impact/impact-2.png" class="w-full h-full object-cover rounded-sm">
+    </div>
+    
+    <div class="absolute bottom-[7vw] left-0 right-0 max-w-7xl mx-auto px-6 lg:px-10 z-10">
+      <p class="reveal-underline text-xs tracking-[0.2em] uppercase text-white font-semibold mb-4">
         What We&rsquo;ve Built
       </p>
-      <h1 class="reveal font-serif font-extrabold text-teal-800 text-4xl sm:text-5xl md:text-6xl leading-[1.05] max-w-2xl" data-delay="80">
+      <h1 class="reveal font-serif font-extrabold text-white text-4xl sm:text-5xl md:text-6xl leading-[1.05] max-w-2xl" data-delay="80">
         Our Impact
       </h1>
-      <p class="reveal text-ink/80 max-w-xl mt-6 text-base leading-relaxed" data-delay="160">
-        Placeholder sentence summarizing the impact of Frontlines, such as who it reaches and over what period.
-      </p>
     </div>
   </section>
 
+  
   <!-- ============ OUR WORK ============ -->
   <section id="our-work" class="bg-cream-50">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-start">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-10 md:py-28 grid md:grid-cols-2 gap-10 items-start">
       <div>
         <h2 class="reveal-underline font-serif font-bold text-teal-800 text-3xl md:text-4xl">
           Our Work
@@ -112,10 +114,7 @@
       </div>
       <div class="reveal-left text-ink/75 leading-relaxed space-y-4 text-[0.95rem]" data-delay="120">
         <p>
-          Placeholder paragraph giving additional context on the work that Frontlines Foundation does, across the three branches. Additional placeholder content.
-        </p>
-        <p>
-          Placeholder paragraph giving additional context on the work that Frontlines Foundation does, across the three branches.
+          Frontline's work spans three different branches: grassroots, research, and policy. Each branch serves Frontline's greater mission of digital literacy and online safety.
         </p>
       </div>
     </div>
@@ -161,21 +160,21 @@ charge.
 
         <figure class="lift-card reveal-left" data-delay="0">
           <div class="w-[25vw] h-[35vh] rounded-sm mb-4 overflow-hidden">
-            <img src="images/grassroots-3.png" class="overflow-hidden w-[100%]">
+            <img src="images/grassroots/grassroots-3.png" class="overflow-hidden w-[100%]">
           </div>
           <figcaption class="text-ink/60 text-sm">Caption for the photograph</figcaption>
         </figure>
 
         <figure class="lift-card reveal-pop" data-delay="80">
           <div class="w-[25vw] h-[35vh] rounded-sm mb-4 overflow-hidden">
-            <img src="images/grassroots-4.png" class="overflow-hidden w-[100%] h-[100%]">
+            <img src="images/grassroots/grassroots-4.png" class="overflow-hidden w-[100%] h-[100%]">
           </div>
           <figcaption class="text-ink/60 text-sm">Caption for the photograph</figcaption>
         </figure>
 
         <figure class="lift-card reveal-right" data-delay="160">
           <div class="w-[25vw] h-[35vh] rounded-sm mb-4 overflow-hidden">
-            <img src="images/grassroots-6.png" class="overflow-hidden w-[100%]">
+            <img src="images/grassroots/grassroots-8.jpg" class="overflow-hidden w-[100%] h-[100%] object-cover aspect-ratio">
           </div>
           <figcaption class="text-ink/60 text-sm">Caption for the photograph</figcaption>
         </figure>
@@ -197,17 +196,17 @@ research, Frontlines has produced three full research papers and various reports
 can be accessed below.
       </p>
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+      <div class="divide-y divide-teal-800/15">
 
-        <article class="lift-card reveal-left" data-delay="0">
-          <div class="placeholder aspect-[4/3] rounded-sm mb-4">
-            <span class="placeholder-label">Cover</span>
+        <article class="reveal-left flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-8 py-8 first:pt-0" data-delay="0">
+          <div class="flex-1">
+            <h3 class="font-serif font-bold text-teal-800 text-lg mb-2">State-Level Strategies to Prevent Elder Fraud in the Age of AI</h3>
+            <p class="text-ink/60 text-xs tracking-wide mb-2">Anshi Bhatt, Grace Kweon, Krish Sav, Anvi Jha, & Chloe Huang</p>
+            <p class="text-ink/70 text-sm leading-relaxed">
+              Short description describing what this research paper is about
+            </p>
           </div>
-          <h3 class="font-serif font-bold text-teal-800 text-lg mb-2">State-Level Strategies to Prevent Elder Fraud in the Age of AI</h3>
-          <p class="text-ink/70 text-sm leading-relaxed mb-3">
-            Short subtitle describing what this research paper is about
-          </p>
-          <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5377929" class="chevron-link inline-flex items-center gap-1 text-teal-800 text-sm font-semibold">
+          <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5377929" class="chevron-link inline-flex items-center gap-1 text-teal-800 text-sm font-semibold shrink-0 sm:ml-6">
             Read more
             <svg class="chevron w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
@@ -215,15 +214,15 @@ can be accessed below.
           </a>
         </article>
 
-        <article class="lift-card reveal-pop" data-delay="100">
-          <div class="placeholder aspect-[4/3] rounded-sm mb-4">
-            <span class="placeholder-label">Cover</span>
+        <article class="reveal-pop flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-8 py-8" data-delay="100">
+          <div class="flex-1">
+            <h3 class="font-serif font-bold text-teal-800 text-lg mb-2">Can AI Detect Misinformation? An Exploratory Comparison of Four Large Language Models</h3>
+            <p class="text-ink/60 text-xs tracking-wide mb-2">Author Name</p>
+            <p class="text-ink/70 text-sm leading-relaxed">
+              Short description describing what this research paper is about
+            </p>
           </div>
-          <h3 class="font-serif font-bold text-teal-800 text-lg mb-2">Title of Research</h3>
-          <p class="text-ink/70 text-sm leading-relaxed mb-3">
-            Short subtitle describing what this research paper is about
-          </p>
-          <a href="#" class="chevron-link inline-flex items-center gap-1 text-teal-800 text-sm font-semibold">
+          <a href="#" class="chevron-link inline-flex items-center gap-1 text-teal-800 text-sm font-semibold shrink-0 sm:ml-6">
             Read more
             <svg class="chevron w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
@@ -231,15 +230,15 @@ can be accessed below.
           </a>
         </article>
 
-        <article class="lift-card reveal-right" data-delay="200">
-          <div class="placeholder aspect-[4/3] rounded-sm mb-4">
-            <span class="placeholder-label">Cover</span>
+        <article class="reveal-right flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-8 py-8 last:pb-0" data-delay="200">
+          <div class="flex-1">
+            <h3 class="font-serif font-bold text-teal-800 text-lg mb-2">Beyond Accessible Use: Addressing AI and Misinformation Gaps in Virginia Internet Literacy Legislation</h3>
+            <p class="text-ink/60 text-xs tracking-wide mb-2">Author Name</p>
+            <p class="text-ink/70 text-sm leading-relaxed">
+              Short description describing what this research paper is about
+            </p>
           </div>
-          <h3 class="font-serif font-bold text-teal-800 text-lg mb-2">Title of Research</h3>
-          <p class="text-ink/70 text-sm leading-relaxed mb-3">
-            Short subtitle describing what this research paper is about
-          </p>
-          <a href="#" class="chevron-link inline-flex items-center gap-1 text-teal-800 text-sm font-semibold">
+          <a href="#" class="chevron-link inline-flex items-center gap-1 text-teal-800 text-sm font-semibold shrink-0 sm:ml-6">
             Read more
             <svg class="chevron w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
@@ -259,62 +258,48 @@ can be accessed below.
       </h2>
       <p class="reveal text-ink/75 leading-relaxed mb-14" data-delay="80">
 Frontlines Foundation Policy branch works to introduce legislation that promotes digital literacy
-education in K-12 institutions. Most recently, Frontlines wrote and got sponsored VA HB 171,
-updating Virginias Internet Safety curriculum for 400k students across the state. Frontlines is
-lobbying for similar legislation in PA and MO.
+education in K-12 institutions. [finish policy branch description]
       </p>
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+      <article class="reveal-pop bg-cream-50 rounded-sm p-8 md:p-12" data-delay="0">
+        <p class="text-xs tracking-[0.2em] uppercase text-teal-800/70 font-semibold mb-3">Virginia House Bill 171</p>
+        <h3 class="font-serif font-bold text-teal-800 text-2xl md:text-3xl mb-5">
+          Internet Safety and Digital Literacy Curriculum Update
+        </h3>
+        <p class="text-ink/75 leading-relaxed mb-8 max-w-3xl">
+          Placeholder description
+        </p>
 
-        <article class="lift-card reveal-right" data-delay="0">
-          <div class="placeholder aspect-[4/3] rounded-sm mb-4">
-            <span class="placeholder-label">Cover</span>
+        <div class="grid sm:grid-cols-3 gap-x-8 gap-y-6 mb-8 pt-8 border-t border-teal-800/15">
+          <div>
+            <p class="text-xs tracking-[0.2em] uppercase text-ink/50 font-semibold mb-2">Sponsor</p>
+            <p class="text-ink/80 text-sm leading-relaxed">Name of sponsoring legislator</p>
           </div>
-          <h3 class="font-serif font-bold text-teal-800 text-lg mb-2">Title of Bill</h3>
-          <p class="text-ink/70 text-sm leading-relaxed mb-3">
-            Short subtitle describing what this research paper is about
-          </p>
+          <div>
+            <p class="text-xs tracking-[0.2em] uppercase text-ink/50 font-semibold mb-2">Status</p>
+            <p class="text-ink/80 text-sm leading-relaxed">Signed into law</p>
+          </div>
+          <div>
+            <p class="text-xs tracking-[0.2em] uppercase text-ink/50 font-semibold mb-2">People Involved</p>
+            <p class="text-ink/80 text-sm leading-relaxed">Names of Frontlines team members and partners involved</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-4">
           <a href="#" class="chevron-link inline-flex items-center gap-1 text-teal-800 text-sm font-semibold">
-            Read more
+            Read the official bill text
             <svg class="chevron w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
             </svg>
           </a>
-        </article>
-
-        <article class="lift-card reveal-pop" data-delay="100">
-          <div class="placeholder aspect-[4/3] rounded-sm mb-4">
-            <span class="placeholder-label">Cover</span>
-          </div>
-          <h3 class="font-serif font-bold text-teal-800 text-lg mb-2">Title of Bill</h3>
-          <p class="text-ink/70 text-sm leading-relaxed mb-3">
-            Short subtitle describing what this research paper is about
-          </p>
           <a href="#" class="chevron-link inline-flex items-center gap-1 text-teal-800 text-sm font-semibold">
-            Read the report
+            Read our policy brief
             <svg class="chevron w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
             </svg>
           </a>
-        </article>
-
-        <article class="lift-card reveal-left" data-delay="200">
-          <div class="placeholder aspect-[4/3] rounded-sm mb-4">
-            <span class="placeholder-label">Cover</span>
-          </div>
-          <h3 class="font-serif font-bold text-teal-800 text-lg mb-2">Title of Bill</h3>
-          <p class="text-ink/70 text-sm leading-relaxed mb-3">
-            Short subtitle describing what this research paper is about
-          </p>
-          <a href="#" class="chevron-link inline-flex items-center gap-1 text-teal-800 text-sm font-semibold">
-            Read the report
-            <svg class="chevron w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-            </svg>
-          </a>
-        </article>
-
-      </div>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -364,7 +349,7 @@ lobbying for similar legislation in PA and MO.
         <div>
           <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Programs</p>
           <ul class="space-y-3 text-sm text-cream-100/80">
-            <li><a href="#grassroots" class="hover:text-white transition-colors">Grassroots Orgs</a></li>
+            <li><a href="#grassroots" class="hover:text-white transition-colors">Grassroots Programming</a></li>
             <li><a href="#research" class="hover:text-white transition-colors">Research</a></li>
             <li><a href="#policy" class="hover:text-white transition-colors">Policy</a></li>
           </ul>

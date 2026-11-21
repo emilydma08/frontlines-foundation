@@ -36,76 +36,74 @@
 <body class="bg-cream-50 text-ink font-sans antialiased">
 
   <!-- ============ HEADER ============ -->
-  <header id="site-header" class="sticky top-0 z-50 pt-3 px-3 md:pt-4 md:px-4 transition-[padding] duration-300">
-    <div id="site-header-inner" class="max-w-7xl mx-auto rounded-2xl bg-cream-50/85 backdrop-blur-md shadow-sm ring-1 ring-ink/10 transition-all duration-300">
-      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between">
-        <a href="#top" class="flex items-center gap-3">
-          <span class="w-12 h-12 rounded-full shrink-0">
-            <img src="images/logo.png">
-          </span>
-          <span class="flex flex-col leading-tight">
-            <span class="font-serif font-bold text-lg text-teal-800">Frontlines Foundation</span>
-            <span class="text-[0.6rem] tracking-[0.15em] uppercase text-ink/60">Digital Literacy &amp; Online Safety</span>
-          </span>
-        </a>
+  <header id="site-header" class="sticky top-0 z-50 bg-cream-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="w-12 h-12 rounded-full shrink-0">
+          <img src="images/logo.png">
+        </span>
+        <span class="flex flex-col leading-tight">
+          <span class="font-serif font-bold text-lg text-teal-800">Frontlines Foundation</span>
+          <span class="text-[0.6rem] tracking-[0.15em] uppercase text-ink/60">Digital Literacy &amp; Online Safety</span>
+        </span>
+      </a>
 
-        <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
-          <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
-          <a href="who-we-are.html" class="hover:text-teal-800 transition-colors">Who We Are</a>
-          <a href="get-involved.html" class="hover:text-teal-800 transition-colors">Get Involved</a>
-          <a href="contact.html" class="bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors">
-            Contact Us
-          </a>
-        </nav>
-
-        <button id="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu" class="md:hidden p-2 -mr-2 text-teal-800">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-        </button>
-      </div>
-
-      <div id="mobile-nav" class="hidden md:hidden flex-col gap-4 px-6 pb-6 text-sm font-medium">
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
         <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
         <a href="who-we-are.html" class="hover:text-teal-800 transition-colors">Who We Are</a>
         <a href="get-involved.html" class="hover:text-teal-800 transition-colors">Get Involved</a>
-        <a href="contact.html" class="inline-block bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors w-fit">
+        <a href="contact.html" class="bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors">
           Contact Us
         </a>
-      </div>
+      </nav>
+
+      <button id="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu" class="md:hidden p-2 -mr-2 text-teal-800">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-nav" class="hidden md:hidden flex-col gap-4 px-6 pb-6 text-sm font-medium bg-cream-50">
+      <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
+      <a href="who-we-are.html" class="hover:text-teal-800 transition-colors">Who We Are</a>
+      <a href="get-involved.html" class="hover:text-teal-800 transition-colors">Get Involved</a>
+      <a href="contact.html" class="inline-block bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors w-fit">
+        Contact Us
+      </a>
     </div>
   </header>
 
   <div id="top"></div>
 
   <!-- ============ HERO ============ -->
-  <section class="relative bg-cream-200">
-    <div class="absolute inset-0">
-      <span class="w-[100vw] rounded-sm">
-        <img src="images/hero-banner.png" class="w-[100%]">
-      </span>
-    </div>
+<section class="relative bg-cream-200 h-[85vh]">
+  <div class="absolute inset-0">
+    <img src="images/media-3-edited.jpg"
+         class="w-full h-full object-cover rounded-sm">
+  </div>
 
-    <div class="relative max-w-7xl mx-auto px-6 lg:px-10 py-24 md:py-32 z-1000">
-      <h1 class="reveal font-serif font-extrabold text-teal-800 text-4xl sm:text-5xl md:text-6xl leading-[1.05] max-w-2xl" data-delay="80">
-        Frontlines Foundation
-      </h1>
-      <p class="reveal text-ink/80 max-w-lg mt-6 text-base leading-relaxed" data-delay="160">
-        Frontlines is a youth-led nonprofit driven by the belief that digital literacy is a basic right, and a powerful tool for protection.
-      </p>
-      <div class="reveal-pop flex flex-wrap items-center gap-4 mt-9" data-delay="280">
-        <a href="get-involved.html" class="pill-btn bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-6 py-3 rounded-sm">
-          Get Involved
-        </a>
-        <a href="impact.html" class="pill-btn border border-teal-800/50 hover:bg-teal-800 hover:text-white text-teal-800 text-xs font-semibold tracking-wider uppercase px-6 py-3 rounded-sm">
-          See Our Impact
-        </a>
-      </div>
+  <!-- Text container -->
+  <div class="absolute bottom-[5.5vw] left-0 right-0 max-w-7xl mx-auto px-6 lg:px-10 z-10">
+    <h1 class="reveal font-serif font-extrabold text-white text-4xl sm:text-5xl md:text-6xl leading-[1.05] max-w-2xl" data-delay="80">
+      Frontlines Foundation
+    </h1>
+    <p class="reveal text-ink/80 max-w-lg mt-6 text-white leading-relaxed" data-delay="160">
+      Frontlines is a youth-led nonprofit driven by the belief that digital literacy is a basic right, and a powerful tool for protection.
+    </p>
+    <div class="reveal-pop flex flex-wrap items-center gap-4 mt-9" data-delay="280">
+      <a href="get-involved.html" class="pill-btn bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-6 py-3 rounded-sm">
+        Get Involved
+      </a>
+      <a href="impact.html" class="pill-btn border border-white-800/50 hover:bg-teal-800 hover:text-white text-white text-xs font-semibold tracking-wider uppercase px-6 py-3 rounded-sm">
+        See Our Impact
+      </a>
     </div>
-  </section>
+  </div>
+</section>
 
   <section id="our-mission" class="bg-cream-50">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 mt-28 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
     <h2 class="reveal-underline font-serif font-bold text-teal-800 text-3xl md:text-4xl">
         Our Mission
       </h2>
@@ -200,15 +198,15 @@
 
         <article class="lift-card reveal-left" data-delay="0">
           <div class="aspect-[4/3] rounded-sm mb-4">
-            <img src="images/media-1.png" class="w-[100%] h-[100%]">
+            <img src="images/media-2.png" class="w-[100%] h-[100%]">
           </div>
-          <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">Virginian Pilot &middot; 07/29/2025</p>
+          <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">Virginian Pilot &middot; July 2025</p>
           <a href="https://www.pilotonline.com/2025/07/29/virginia-beach-teen-literacy-nonprofit/" target="_blank"><h3 class="font-serif font-bold text-teal-800 text-lg mb-2">Virginia Beach Teen Literacy Nonprofit</h3></a>
         </article>
 
         <article class="lift-card reveal-pop" data-delay="80">
           <div class="aspect-[4/3] rounded-sm mb-4">
-            <img src="images/media-1.png" class="w-[100%] h-[100%]">
+            <img src="images/media/vital-voices.jpeg" class="w-[100%] h-[100%]">
           </div>
           <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">Vital Voices &middot; 2026</p>
           <a href="https://www.vitalvoices.org/fellow/anshi-bhatt/" target="_blank"><h3 class="font-serif font-bold text-teal-800 text-lg mb-2">Frontlines Foundation | 2026 Fellowship</h3></a>
@@ -216,15 +214,15 @@
 
         <article class="lift-card reveal-right" data-delay="160">
           <div class="aspect-[4/3] rounded-sm mb-4">
-            <img src="images/media-1.png" class="w-[100%] h-[100%]">
+            <img src="images/media/coast-live.jpeg" class="w-[100%] h-[100%] object-cover aspect-ratio">
           </div>
-          <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">Coast Live &middot; 8/21/2025</p>
+          <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">Coast Live &middot; August 2025</p>
           <a href="https://www.wtkr.com/coast-live/how-helping-family-helped-others-on-coast-live" target="_blank"><h3 class="font-serif font-bold text-teal-800 text-lg mb-2">How Helping Family Helped Others on Coast Live</h3></a>
         </article>
 
         <article class="lift-card reveal-left" data-delay="0">
           <div class="aspect-[4/3] rounded-sm mb-4">
-            <img src="images/media-1.png" class="w-[100%] h-[100%]">
+            <img src="images/media/chatgpt-futures.webp" class="w-[100%] h-[100%]">
           </div>
           <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">ChatGPT Futures &middot; 2026</p>
           <a href="https://chatgpt.com/futures/#frontlines-foundation" target="_blank"><h3 class="font-serif font-bold text-teal-800 text-lg mb-2">Helping 18K+ people avoid online scams</h3></a>
@@ -232,15 +230,15 @@
 
         <article class="lift-card reveal-pop" data-delay="80">
           <div class="aspect-[4/3] rounded-sm mb-4">
-            <img src="images/media-1.png" class="w-[100%] h-[100%]">
+            <img src="images/media/ssrn.jpg" class="w-[100%] h-[100%] object-cover aspect-ratio">
           </div>
-          <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">Social Science Research Network &middot; 8/4/2025</p>
+          <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">Social Science Research Network &middot; August 2025</p>
           <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5377929" target="_blank"><h3 class="font-serif font-bold text-teal-800 text-lg mb-2">State-Level Strategies to Prevent Elder Fraud in the Age of AI</h3></a>
         </article>
 
         <article class="lift-card reveal-right" data-delay="160">
           <div class="aspect-[4/3] rounded-sm mb-4">
-            <img src="images/media-1.png" class="w-[100%] h-[100%]">
+            <img src="images/media/un-capture-2.png" class="w-[100%] h-[100%] object-cover aspect-ratio">
           </div>
           <p class="text-xs tracking-wide uppercase text-ink/50 mb-2">United Nations &middot; April 2025</p>
           <a href="https://drive.google.com/file/d/19m4F_jWLHB2R_TKrMRZD4wPPmBBdf2Fh/view" target="_blank"><h3 class="font-serif font-bold text-teal-800 text-lg mb-2">ECOSOC Youth Forum</h3></a>
@@ -296,7 +294,7 @@
         <div>
           <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Branches</p>
           <ul class="space-y-3 text-sm text-cream-100/80">
-            <li><a href="impact.html#grassroots" class="hover:text-white transition-colors">Grassroots Orgs</a></li>
+            <li><a href="impact.html#grassroots" class="hover:text-white transition-colors">Grassroots Programming</a></li>
             <li><a href="impact.html#research" class="hover:text-white transition-colors">Research</a></li>
             <li><a href="impact.html#policy" class="hover:text-white transition-colors">Policy</a></li>
           </ul>
