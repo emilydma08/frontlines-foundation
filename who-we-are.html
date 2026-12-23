@@ -4,6 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Who We Are — Frontlines Foundation</title>
+<link rel="icon" href="images/logo.png" />
 <link rel="stylesheet" href="styles.css" />
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
@@ -11,21 +12,27 @@
     theme: {
       extend: {
         colors: {
-          cream: {
-            50: '#fdfbf6',
-            100: '#f4efe4',
-            200: '#e8e1d1',
+          paper: {
+            50: '#fbf8f1',
+            100: '#f3eee1',
+            200: '#e9e1cd',
           },
           teal: {
-            700: '#3a6b6b',
-            800: '#2b5959',
-            900: '#1f3d3d',
+            500: '#2a9aa6',
+            700: '#11707c',
+            800: '#0c5f6a',
+            900: '#0a3a40',
           },
-          ink: '#3f3d36',
+          ink: '#14282a',
+          tomato: {
+            DEFAULT: '#ef6c4a',
+            700: '#c8431f',
+          },
+          sun: '#f4c247',
         },
         fontFamily: {
-          serif: ['"Playfair Display"', 'Georgia', 'serif'],
-          sans: ['"Inter"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          display: ['"Bricolage Grotesque"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          sans: ['"Atkinson Hyperlegible Next"', '"Atkinson Hyperlegible"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         },
       },
     },
@@ -33,325 +40,338 @@
 </script>
 <script src="script.js" defer></script>
 </head>
-<body class="bg-cream-50 text-ink font-sans antialiased">
-
+<body class="bg-paper-100 text-ink font-sans antialiased">
   <!-- ============ HEADER ============ -->
-  <header id="site-header" class="sticky top-0 z-50 bg-cream-50">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-3">
-        <span class="w-12 h-12 rounded-full shrink-0">
-          <img src="images/logo.png">
-        </span>
-        <span class="flex flex-col leading-tight">
-          <span class="font-serif font-bold text-lg text-teal-800">Frontlines Foundation</span>
-          <span class="text-[0.6rem] tracking-[0.15em] uppercase text-ink/60">Digital Literacy &amp; Online Safety</span>
+  <header id="site-header" class="sticky top-0 z-50 bg-paper-100/95 backdrop-blur border-b-[1.5px] border-ink">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-3 flex items-center justify-between gap-6">
+      <a href="index.html" class="group flex items-center gap-3">
+        <img src="images/logo.png" alt="" class="w-12 h-12 shrink-0 transition-transform duration-500">
+        <span class="flex flex-col">
+          <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight leading-none">Frontlines Foundation</span>
+          <span class="text-sm text-ink/60 leading-none mt-1.5">Digital literacy &amp; online safety</span>
         </span>
       </a>
 
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
-        <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
-        <a href="who-we-are.html" class="text-teal-800 font-semibold border-b-2 border-teal-800 pb-0.5">Who We Are</a>
-        <a href="get-involved.html" class="hover:text-teal-800 transition-colors">Get Involved</a>
-        <a href="contact.html" class="bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors">
-          Contact Us
-        </a>
+      <nav class="hidden md:flex items-center gap-7 font-display font-semibold">
+        <a href="impact.html" class="nav-link">Our Impact</a>
+        <a href="who-we-are.html" class="nav-link is-active" aria-current="page">Who We Are</a>
+        <a href="get-involved.html" class="nav-link">Get Involved</a>
+        <a href="contact.html" class="btn btn-sm btn-primary inline-flex items-center gap-2 font-display font-semibold text-[0.9rem] leading-none px-[1.1rem] py-2.5 rounded-full border-[1.5px] transition-colors bg-teal-800 border-teal-800 text-paper-50 hover:bg-teal-900 hover:border-teal-900">Contact Us</a>
       </nav>
 
-      <button id="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu" class="md:hidden p-2 -mr-2 text-teal-800">
-        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+      <button id="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu" class="md:hidden p-2 -mr-2 text-ink">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h11M4 17h16" />
         </svg>
       </button>
     </div>
 
-    <div id="mobile-nav" class="hidden md:hidden flex-col gap-4 px-6 pb-6 text-sm font-medium bg-cream-50">
-      <a href="impact.html" class="hover:text-teal-800 transition-colors">Our Impact</a>
-      <a href="who-we-are.html" class="text-teal-800 font-semibold">Who We Are</a>
-      <a href="get-involved.html" class="hover:text-teal-800 transition-colors">Get Involved</a>
-      <a href="contact.html" class="inline-block bg-teal-800 hover:bg-teal-700 text-white text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm transition-colors w-fit">
-        Contact Us
-      </a>
+    <div id="mobile-nav" class="hidden md:hidden flex-col gap-4 px-6 pt-2 pb-6 font-display font-semibold text-lg">
+      <a href="impact.html" class="nav-link w-fit">Our Impact</a>
+      <a href="who-we-are.html" class="nav-link is-active w-fit" aria-current="page">Who We Are</a>
+      <a href="get-involved.html" class="nav-link w-fit">Get Involved</a>
+      <a href="contact.html" class="btn btn-sm btn-primary inline-flex items-center gap-2 font-display font-semibold text-[0.9rem] leading-none px-[1.1rem] py-2.5 rounded-full border-[1.5px] transition-colors bg-teal-800 border-teal-800 text-paper-50 hover:bg-teal-900 hover:border-teal-900 w-fit">Contact Us</a>
     </div>
   </header>
 
-  <div id="top"></div>
+  <main id="main">
 
-  <!-- ============ PAGE INTRO ============ -->
-  <section class="bg-cream-200">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28">
-      <h1 class="reveal font-serif font-extrabold text-teal-800 text-4xl sm:text-5xl md:text-6xl leading-[1.05] max-w-2xl" data-delay="80">
-        Who We Are
-      </h1>
-      <p class="reveal text-ink/80 max-w-2xl mt-6 text-base leading-relaxed" data-delay="160">
-        Our work at Frontlines Foundation wouldn&rsquo;t be possible without the dedication of our other incredible volunteers, research fellows, interns, and advocates across the United States and around the world.
-      </p>
+  <!-- ============ HERO ============ -->
+  <section class="relative h-[70vh] min-h-[380px] bg-teal-900 overflow-hidden">
+    <img src="images/media-4.png" alt="Two Frontlines presenters leading a digital safety workshop for a room of older adults" class="absolute inset-0 w-full h-full object-cover object-[center_30%]">
+    <div class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/40 to-ink/0" aria-hidden="true"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-ink/50 to-ink/0 md:to-50%" aria-hidden="true"></div>
+
+    <div class="absolute bottom-0 inset-x-0">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 pb-12 md:pb-16">
+        <p class="reveal eyebrow eyebrow-light flex items-center gap-2.5 font-display font-semibold text-[0.95rem] before:content-[''] before:block before:w-7 before:h-0.5 before:bg-current text-sun mb-4">The people behind it</p>
+        <h1 class="reveal headline font-display font-bold text-paper-50 text-5xl sm:text-6xl md:text-7xl leading-none max-w-3xl" data-delay="80">
+          Who We Are
+        </h1>
+      </div>
     </div>
   </section>
 
   <!-- ============ OUR STORY ============ -->
-  <section class="bg-cream-50">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-start">
-      <h2 class="reveal-underline font-serif font-bold text-teal-800 text-3xl md:text-4xl">
-        Our story
-      </h2>
-      <div class="reveal-right text-ink/75 leading-relaxed space-y-4 text-[0.95rem]" data-delay="120">
-        <p>
-          Placeholder paragraph giving additional context on the work that Frontlines Foundation does, across the three branches. Additional placeholder content.
-        </p>
-        <p>
-          Placeholder paragraph giving additional context on the work that Frontlines Foundation does, across the three branches.
-        </p>
+  <section class="border-t-[1.5px] border-ink">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-26 grid lg:grid-cols-[0.8fr_1.2fr] gap-12 lg:gap-16 items-center">
+      <div class="reveal">
+        <h2 class="headline text-4xl md:text-6xl">Our Community</h2>
+      </div>
+      <div class="reveal-right" data-delay="120">
+        <div class="border-l-4 border-sun pl-6 md:pl-8 space-y-5 text-lg text-ink/85 leading-relaxed">
+          <p>
+            Our work at Frontlines Foundation wouldn&rsquo;t be possible without the dedication of our other incredible volunteers, research fellows, interns, and advocates across the United States and around the world.
+          </p>
+          <p>
+            Across policy, research, and grassroots organizations, we aim to maximize our impact and improve digital literacy and safety.
+          </p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ============ LEADERSHIP TEAM ============ -->
-  <section class="bg-cream-200">
+  <section class="bg-paper-200 border-t-[1.5px] border-ink">
     <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-28">
-      <p class="reveal-underline text-xs tracking-[0.2em] uppercase text-teal-800/80 font-semibold mb-4">
-        Leadership
-      </p>
-      <h2 class="reveal font-serif font-bold text-teal-800 text-3xl md:text-4xl mb-4" data-delay="60">
-        Leadership Team
-      </h2>
-      <p class="reveal text-ink/75 leading-relaxed mb-14" data-delay="120">
-        Frontlines Foundation wouldn't be possible without the efforts of our amazing leadership team!
-      </p>
+      <div class="grid lg:grid-cols-2 gap-6 lg:gap-16 items-end mb-14">
+        <div class="reveal">
+          <h2 class="headline text-4xl md:text-6xl">Leadership Team</h2>
+        </div>
+      </div>
 
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-12">
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-5 sm:gap-x-8 gap-y-10 sm:gap-y-14">
 
-        <!-- 10 leadership cards, 4 / 4 / 2 -->
-        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-left" data-delay="0"
-          data-name="Anshi Bhatt" data-title="Founder & Chief Executive Officer"
-          data-bio="Anshi Bhatt is a sophomore at Georgetown University studying Government and Computer Science. She is orginally from Virginia Beach and went to high school in New York. Anshi founded Frontlines Foundation, which aims to promote digital literacy for vulnerable communities, after her grandfather fell victim to a digital scam. She has spoken at the United Nations, given a TEDx talk, and invited to OpenAI’s HQ for her advocacy in this space."
-          data-linkedin="https://www.linkedin.com/in/anshi-bhatt-9b3078273" >
-          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
-            <span><img src="images/headshots/anshi-headshot.jpeg"></span>
-            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
-              View Bio
-            </span>
-          </div>
-          <p class="font-serif font-bold text-teal-800">Anshi Bhatt</p>
-          <p class="text-ink/60 text-sm">Founder & Chief Executive Officer</p>
-        </button>
+        <!-- leadership cards -->
+        <div class="reveal" data-delay="0">
+          <button type="button" class="person-card group block w-full text-left cursor-pointer"
+            data-name="Anshi Bhatt" data-title="Founder & Chief Executive Officer"
+            data-bio="Anshi Bhatt is a sophomore at Georgetown University studying Government and Computer Science. She is orginally from Virginia Beach and went to high school in New York. Anshi founded Frontlines Foundation, which aims to promote digital literacy for vulnerable communities, after her grandfather fell victim to a digital scam. She has spoken at the United Nations, given a TEDx talk, and invited to OpenAI’s HQ for her advocacy in this space."
+            data-linkedin="https://www.linkedin.com/in/anshi-bhatt-9b3078273" >
+            <div class="polaroid">
+              <div class="relative aspect-square overflow-hidden rounded-2xl border-[1.5px] border-ink bg-paper-200">
+                <img src="images/headshots/anshi-headshot.jpeg" alt="" class="w-full h-full object-cover">
+                <span class="tag tag-sun !text-xs font-display font-semibold leading-none px-3 py-1.5 rounded-full bg-sun text-ink items-center absolute bottom-3 right-3 !hidden md:!inline-flex md:opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">Read bio</span>
+              </div>
+              <p class="font-display font-bold text-lg leading-tight mt-3">Anshi Bhatt</p>
+              <p class="text-ink/70 text-sm leading-snug mt-1">Founder & Chief Executive Officer</p>
+            </div>
+          </button>
+        </div>
 
-        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-pop" data-delay="80"
-          data-name="Aniketh Koneru" data-title="Director of Public Relations"
-          data-bio="I am a student currently pursuing a Master of Science in Communication at Northwestern University, focusing on inclusive environments and data-driven communication strategies.​ Recently graduated with honors from the University of Oklahoma with a B.A. in Public Relations, I have led impactful BEDI initiatives, including student government legislation and collaborative university projects. My experience includes co-authoring and presenting research at an AEJMC conference, driving social media campaigns for national organizations and PR consulting for companies, non-profits, and government municipalities. Beyond advocacy, I like to explore contemporaneous topics in pop culture, dance, draw, and do event planning. "
-          data-linkedin="https://www.linkedin.com/in/aniketh-koneru-660459277/">
-          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
-            <span><img src="images/headshots/aniketh-koneru.png"></span>
-            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
-              View Bio
-            </span>
-          </div>
-          <p class="font-serif font-bold text-teal-800">Aniketh Koneru</p>
-          <p class="text-ink/60 text-sm">Director of Public Relations</p>
-        </button>
+        <div class="reveal" data-delay="80">
+          <button type="button" class="person-card group block w-full text-left cursor-pointer"
+            data-name="Aniketh Koneru" data-title="Director of Public Relations"
+            data-bio="I am a student currently pursuing a Master of Science in Communication at Northwestern University, focusing on inclusive environments and data-driven communication strategies.​ Recently graduated with honors from the University of Oklahoma with a B.A. in Public Relations, I have led impactful BEDI initiatives, including student government legislation and collaborative university projects. My experience includes co-authoring and presenting research at an AEJMC conference, driving social media campaigns for national organizations and PR consulting for companies, non-profits, and government municipalities. Beyond advocacy, I like to explore contemporaneous topics in pop culture, dance, draw, and do event planning. "
+            data-linkedin="https://www.linkedin.com/in/aniketh-koneru-660459277/">
+            <div class="polaroid">
+              <div class="relative aspect-square overflow-hidden rounded-2xl border-[1.5px] border-ink bg-paper-200">
+                <img src="images/headshots/aniketh-koneru.png" alt="" class="w-full h-full object-cover">
+                <span class="tag tag-sun !text-xs font-display font-semibold leading-none px-3 py-1.5 rounded-full bg-sun text-ink items-center absolute bottom-3 right-3 !hidden md:!inline-flex md:opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">Read bio</span>
+              </div>
+              <p class="font-display font-bold text-lg leading-tight mt-3">Aniketh Koneru</p>
+              <p class="text-ink/70 text-sm leading-snug mt-1">Director of Public Relations</p>
+            </div>
+          </button>
+        </div>
 
-        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-right" data-delay="160"
-          data-name="Selin Cangir" data-title="Co-Director of Marketing"
-          data-bio="I am a high school student passionate about helping others and advocating for the unique  tools and opportunities the digital world provides. I am dedicated to volunteer work that revolves around both teaching and learning from others, I love to connect with people in a way that I can weather that be online or in person. I am an avid reader and writer and truly believe in the power of words in the sense that they are more than capable of shifting one’s perspective, they can make a lifetime of difference. I have been involved with DECA and plan to continue my involvement, it is an entrepreneurial club that I am deeply grateful for which teaches communication, organization, and public speaking skills."
-          data-linkedin="https://www.linkedin.com/in/selin-cangir-52a696368/">
-          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
-            <span><img src="images/headshots/selin-cangir.png"></span>
-            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
-              View Bio
-            </span>
-          </div>
-          <p class="font-serif font-bold text-teal-800">Selin Cangir</p>
-          <p class="text-ink/60 text-sm">Co-Director of Marketing</p>
-        </button>
+        <div class="reveal" data-delay="160">
+          <button type="button" class="person-card group block w-full text-left cursor-pointer"
+            data-name="Selin Cangir" data-title="Co-Director of Marketing"
+            data-bio="I am a high school student passionate about helping others and advocating for the unique  tools and opportunities the digital world provides. I am dedicated to volunteer work that revolves around both teaching and learning from others, I love to connect with people in a way that I can weather that be online or in person. I am an avid reader and writer and truly believe in the power of words in the sense that they are more than capable of shifting one’s perspective, they can make a lifetime of difference. I have been involved with DECA and plan to continue my involvement, it is an entrepreneurial club that I am deeply grateful for which teaches communication, organization, and public speaking skills."
+            data-linkedin="https://www.linkedin.com/in/selin-cangir-52a696368/">
+            <div class="polaroid">
+              <div class="relative aspect-square overflow-hidden rounded-2xl border-[1.5px] border-ink bg-paper-200">
+                <img src="images/headshots/selin-cangir.png" alt="" class="w-full h-full object-cover">
+                <span class="tag tag-sun !text-xs font-display font-semibold leading-none px-3 py-1.5 rounded-full bg-sun text-ink items-center absolute bottom-3 right-3 !hidden md:!inline-flex md:opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">Read bio</span>
+              </div>
+              <p class="font-display font-bold text-lg leading-tight mt-3">Selin Cangir</p>
+              <p class="text-ink/70 text-sm leading-snug mt-1">Co-Director of Marketing</p>
+            </div>
+          </button>
+        </div>
 
-        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-pop" data-delay="240"
-          data-name="Rithika Pendurthi" data-title="Co-Director of Marketing"
-          data-bio="Hi! My name is Rithika Pendurthi, and I am a high school student from St. Louis, Missouri. At school, I am involved in Speech and Debate, FBLA, Mock Trial, and choir. In my free time, I teach piano, volunteer, travel, and spend time with my friends. I also enjoy competing in various events, and I have placed at the district and state levels for debate and FBLA. I'm passionate about economics and policy and am interested in going into the business field. I'm so glad to be working with Frontlines as it provides a great message with amazing opportunities."
-          data-linkedin="https://www.linkedin.com/in/rithika-pendurthi-379339201/">
-          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
-            <span><img src="images/headshots/rithika-p.png"></span>
-            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
-              View Bio
-            </span>
-          </div>
-          <p class="font-serif font-bold text-teal-800">Rithika Pendurthi</p>
-          <p class="text-ink/60 text-sm">Co-Director of Marketing</p>
-        </button>
+        <div class="reveal" data-delay="240">
+          <button type="button" class="person-card group block w-full text-left cursor-pointer"
+            data-name="Rithika Pendurthi" data-title="Co-Director of Marketing"
+            data-bio="Hi! My name is Rithika Pendurthi, and I am a high school student from St. Louis, Missouri. At school, I am involved in Speech and Debate, FBLA, Mock Trial, and choir. In my free time, I teach piano, volunteer, travel, and spend time with my friends. I also enjoy competing in various events, and I have placed at the district and state levels for debate and FBLA. I'm passionate about economics and policy and am interested in going into the business field. I'm so glad to be working with Frontlines as it provides a great message with amazing opportunities."
+            data-linkedin="https://www.linkedin.com/in/rithika-pendurthi-379339201/">
+            <div class="polaroid">
+              <div class="relative aspect-square overflow-hidden rounded-2xl border-[1.5px] border-ink bg-paper-200">
+                <img src="images/headshots/rithika-p.png" alt="" class="w-full h-full object-cover">
+                <span class="tag tag-sun !text-xs font-display font-semibold leading-none px-3 py-1.5 rounded-full bg-sun text-ink items-center absolute bottom-3 right-3 !hidden md:!inline-flex md:opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">Read bio</span>
+              </div>
+              <p class="font-display font-bold text-lg leading-tight mt-3">Rithika Pendurthi</p>
+              <p class="text-ink/70 text-sm leading-snug mt-1">Co-Director of Marketing</p>
+            </div>
+          </button>
+        </div>
 
-        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-left" data-delay="0"
-          data-name="Adelaine Law" data-title="Director of Recruitment"
-          data-bio="I'm a current high school senior from St. Louis, Missouri. Within my school, I participate in Speech & Debate, Girl Scouts, where I have earned my Silver & Bronze Award, Epsilon Beta, where I serve as the State President, FBLA, where I have qualified nationally for Impromptu Speaking, and Youth and Government, where I serve as the Lewis Conference Chief-of-Staff. I am also involved in music performance, playing in my School's Marching Band where I serve as the Drum Major and playing the clarinet in the St. Louis Youth Wind Symphony. Outside of school I am the State Outreach Director for the American Youth Association, working on legislation regarding mental health in Missouri youth and I also am a Ballotpedia Research Fellow, working to expand voter contact information for those around the U.S. Beyond my love for government and policy I like to bake, pet my cat Lemon, read, make earrings out of clay, and scrapbook. I love staying busy while working to make the world a better place through policy change and advocacy."
-          data-linkedin="https://www.linkedin.com/in/dhruv-chakravarthula/">
-          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
-            <span><img src="images/headshots/adelaine-law.png"></span>
-            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
-              View Bio
-            </span>
-          </div>
-          <p class="font-serif font-bold text-teal-800">Adelaine Law</p>
-          <p class="text-ink/60 text-sm">Director of Recruitment</p>
-        </button>
+        <div class="reveal" data-delay="0">
+          <button type="button" class="person-card group block w-full text-left cursor-pointer"
+            data-name="Adelaine Law" data-title="Director of Recruitment"
+            data-bio="I'm a current high school senior from St. Louis, Missouri. Within my school, I participate in Speech & Debate, Girl Scouts, where I have earned my Silver & Bronze Award, Epsilon Beta, where I serve as the State President, FBLA, where I have qualified nationally for Impromptu Speaking, and Youth and Government, where I serve as the Lewis Conference Chief-of-Staff. I am also involved in music performance, playing in my School's Marching Band where I serve as the Drum Major and playing the clarinet in the St. Louis Youth Wind Symphony. Outside of school I am the State Outreach Director for the American Youth Association, working on legislation regarding mental health in Missouri youth and I also am a Ballotpedia Research Fellow, working to expand voter contact information for those around the U.S. Beyond my love for government and policy I like to bake, pet my cat Lemon, read, make earrings out of clay, and scrapbook. I love staying busy while working to make the world a better place through policy change and advocacy."
+            data-linkedin="https://www.linkedin.com/in/adeline-law-500543301/">
+            <div class="polaroid">
+              <div class="relative aspect-square overflow-hidden rounded-2xl border-[1.5px] border-ink bg-paper-200">
+                <img src="images/headshots/adelaine-law.png" alt="" class="w-full h-full object-cover">
+                <span class="tag tag-sun !text-xs font-display font-semibold leading-none px-3 py-1.5 rounded-full bg-sun text-ink items-center absolute bottom-3 right-3 !hidden md:!inline-flex md:opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">Read bio</span>
+              </div>
+              <p class="font-display font-bold text-lg leading-tight mt-3">Adelaine Law</p>
+              <p class="text-ink/70 text-sm leading-snug mt-1">Director of Recruitment</p>
+            </div>
+          </button>
+        </div>
 
-        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-pop" data-delay="80"
-          data-name="Emily Ma" data-title="Director of Technology"
-          data-bio="I'm currently in high school senior from Redmond, Washington and [unfinished]"
-          data-linkedin="https://www.linkedin.com/in/emily-ma-a810a5348/">
-          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
-            <span class="placeholder-label">Image</span>
-            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
-              View Bio
-            </span>
-          </div>
-          <p class="font-serif font-bold text-teal-800">Emily Ma</p>
-          <p class="text-ink/60 text-sm">Director of Technology</p>
-        </button>
+        <div class="reveal" data-delay="80">
+          <button type="button" class="person-card group block w-full text-left cursor-pointer"
+            data-name="Emily Ma" data-title="Director of Technology"
+            data-bio="I'm a current high school senior from Redmond, Washington. At school, I'm involved in Technology Student Association, Girls Who Code, and the tennis team. In my free time, I enjoy going on long walks, making fun drinks, and playing the piano. I'm interested in the intersection between technology and human behavior, specifically with machine learning."
+            data-linkedin="https://www.linkedin.com/in/emily-ma-a810a5348/">
+            <div class="polaroid">
+              <div class="relative aspect-square overflow-hidden rounded-2xl border-[1.5px] border-ink bg-paper-200">
+                <img src="images/headshots/emily-m.jpg" alt="" class="w-full h-full object-cover">
+                <span class="tag tag-sun !text-xs font-display font-semibold leading-none px-3 py-1.5 rounded-full bg-sun text-ink items-center absolute bottom-3 right-3 !hidden md:!inline-flex md:opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">Read bio</span>
+              </div>
+              <p class="font-display font-bold text-lg leading-tight mt-3">Emily Ma</p>
+              <p class="text-ink/70 text-sm leading-snug mt-1">Director of Technology</p>
+            </div>
+          </button>
+        </div>
 
-        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-pop" data-delay="80"
-          data-name="Saatvik Kundoor" data-title="Director of Game Development"
-          data-bio="Placeholder."
-          data-linkedin="https://www.linkedin.com/in/saatvik-kundoor-836259329/">
-          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
-            <span class="placeholder-label">Image</span>
-            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
-              View Bio
-            </span>
-          </div>
-          <p class="font-serif font-bold text-teal-800">Saatvik Kundoor</p>
-          <p class="text-ink/60 text-sm">Director of Game Development</p>
-        </button>
+        <div class="reveal" data-delay="160">
+          <button type="button" class="person-card group block w-full text-left cursor-pointer"
+            data-name="Saatvik Kundoor" data-title="Director of Game Development"
+            data-bio="Placeholder."
+            data-linkedin="https://www.linkedin.com/in/saatvik-kundoor-836259329/">
+            <div class="polaroid">
+              <div class="relative aspect-square overflow-hidden rounded-2xl border-[1.5px] border-ink flex items-center justify-center">
+              </div>
+              <p class="font-display font-bold text-lg leading-tight mt-3">Saatvik Kundoor</p>
+              <p class="text-ink/70 text-sm leading-snug mt-1">Director of Game Development</p>
+            </div>
+          </button>
+        </div>
 
-        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-pop" data-delay="80"
-          data-name="Boden Moraski" data-title="Director of Policy"
-          data-bio="I am a high school founder, writer, and researcher focused on developing ethical AI tools that bridge the gap between technology and social good. Currently, I am working with Carnegie Mellon professors on civil discourse AI platforms and leading development of award-winning initiatives such as the AI Ethical Compass. I have also worked with organizations such as AI4K12, SPIG Technologies, BindWell (YC W25), and Glimmer Health. My work has taken me from presenting at the U.S. Capitol on AI ethics to developing educational platforms for underresourced communities, and when not working you can find me running, writing poetry, and composing music (quite poorly)."
-          data-linkedin="https://www.linkedin.com/in/boden-moraski/">
-          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
-            <span><img src="images/headshots/boden-moraski.png"></span>
-            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
-              View Bio
-            </span>
-          </div>
-          <p class="font-serif font-bold text-teal-800">Boden Moraski</p>
-          <p class="text-ink/60 text-sm">Director of Policy</p>
-        </button>
+        <div class="reveal" data-delay="240">
+          <button type="button" class="person-card group block w-full text-left cursor-pointer"
+            data-name="Boden Moraski" data-title="Director of Policy"
+            data-bio="I am a high school founder, writer, and researcher focused on developing ethical AI tools that bridge the gap between technology and social good. Currently, I am working with Carnegie Mellon professors on civil discourse AI platforms and leading development of award-winning initiatives such as the AI Ethical Compass. I have also worked with organizations such as AI4K12, SPIG Technologies, BindWell (YC W25), and Glimmer Health. My work has taken me from presenting at the U.S. Capitol on AI ethics to developing educational platforms for underresourced communities, and when not working you can find me running, writing poetry, and composing music (quite poorly)."
+            data-linkedin="https://www.linkedin.com/in/boden-moraski/">
+            <div class="polaroid">
+              <div class="relative aspect-square overflow-hidden rounded-2xl border-[1.5px] border-ink bg-paper-200">
+                <img src="images/headshots/boden-moraski.png" alt="" class="w-full h-full object-cover">
+                <span class="tag tag-sun !text-xs font-display font-semibold leading-none px-3 py-1.5 rounded-full bg-sun text-ink items-center absolute bottom-3 right-3 !hidden md:!inline-flex md:opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">Read bio</span>
+              </div>
+              <p class="font-display font-bold text-lg leading-tight mt-3">Boden Moraski</p>
+              <p class="text-ink/70 text-sm leading-snug mt-1">Director of Policy</p>
+            </div>
+          </button>
+        </div>
 
-        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-right" data-delay="160"
-          data-name="Grace Kweon" data-title="Co-Director of Research"
-          data-bio="I am a Political Science major at the University of Missouri. I enjoy writing in my free time and hope to become a lawyer and/or work in influencing the government. "
-          data-linkedin="https://www.linkedin.com/in/grace-kweon-5ba83a300/">
-          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
-            <span><img class="h-[100%] w-[100%] object-cover aspect-ratio" src="images/headshots/grace-k.jpeg"></span>
-            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
-              View Bio
-            </span>
-          </div>
-          <p class="font-serif font-bold text-teal-800">Grace Kweon</p>
-          <p class="text-ink/60 text-sm">Co-Director of Research</p>
-        </button>
+        <div class="reveal" data-delay="0">
+          <button type="button" class="person-card group block w-full text-left cursor-pointer"
+            data-name="Grace Kweon" data-title="Co-Director of Research"
+            data-bio="I am a Political Science major at the University of Missouri. I enjoy writing in my free time and hope to become a lawyer and/or work in influencing the government. "
+            data-linkedin="https://www.linkedin.com/in/grace-kweon-5ba83a300/">
+            <div class="polaroid">
+              <div class="relative aspect-square overflow-hidden rounded-2xl border-[1.5px] border-ink bg-paper-200">
+                <img src="images/headshots/grace-k.jpeg" alt="" class="w-full h-full object-cover">
+                <span class="tag tag-sun !text-xs font-display font-semibold leading-none px-3 py-1.5 rounded-full bg-sun text-ink items-center absolute bottom-3 right-3 !hidden md:!inline-flex md:opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">Read bio</span>
+              </div>
+              <p class="font-display font-bold text-lg leading-tight mt-3">Grace Kweon</p>
+              <p class="text-ink/70 text-sm leading-snug mt-1">Co-Director of Research</p>
+            </div>
+          </button>
+        </div>
 
-        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-pop" data-delay="240"
-          data-name="Krish Sav" data-title="Co-Director of Research"
-          data-bio="I'm a Computer Science student at UT Austin and am passionate about converging AI and cybersecurity to build secure, scalable solutions. I love research since it helps me to explore new domains and contribute meaningfully to the fields I enjoy. In 2025, I placed 2nd in the state of Texas for the SkillsUSA Computer Programming event. Outside of coding, I enjoy watching soccer matches!"
-          data-linkedin="https://www.linkedin.com/in/krish-sav/">
-          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
-            <span><img src="images/headshots/krish-sav.jpg"></span>
-            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
-              View Bio
-            </span>
-          </div>
-          <p class="font-serif font-bold text-teal-800">Krish Sav</p>
-          <p class="text-ink/60 text-sm">Co-Director of Research</p>
-        </button>
+        <div class="reveal" data-delay="80">
+          <button type="button" class="person-card group block w-full text-left cursor-pointer"
+            data-name="Krish Sav" data-title="Co-Director of Research"
+            data-bio="I'm a Computer Science student at UT Austin and am passionate about converging AI and cybersecurity to build secure, scalable solutions. I love research since it helps me to explore new domains and contribute meaningfully to the fields I enjoy. In 2025, I placed 2nd in the state of Texas for the SkillsUSA Computer Programming event. Outside of coding, I enjoy watching soccer matches!"
+            data-linkedin="https://www.linkedin.com/in/krish-sav/">
+            <div class="polaroid">
+              <div class="relative aspect-square overflow-hidden rounded-2xl border-[1.5px] border-ink bg-paper-200">
+                <img src="images/headshots/krish-sav.jpg" alt="" class="w-full h-full object-cover">
+                <span class="tag tag-sun !text-xs font-display font-semibold leading-none px-3 py-1.5 rounded-full bg-sun text-ink items-center absolute bottom-3 right-3 !hidden md:!inline-flex md:opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">Read bio</span>
+              </div>
+              <p class="font-display font-bold text-lg leading-tight mt-3">Krish Sav</p>
+              <p class="text-ink/70 text-sm leading-snug mt-1">Co-Director of Research</p>
+            </div>
+          </button>
+        </div>
 
-        <button type="button" class="person-card lift-card group block w-full text-left bg-transparent border-0 p-0 cursor-pointer rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-800 focus-visible:outline-offset-4 reveal-left" data-delay="0"
-          data-name="Ayesha Afghan" data-title="Co-Director of Research"
-          data-bio="I am a student researcher and youth advocate based in New York with interests in law, artificial intelligence, and civic engagement. I have conducted researching that spans various topics from international politics to AI and social interaction. I have also interned with government and judicial offices, exploring how technology shapes policy, access to information, and public life. Through my work with legislators and public officials, I am especially dedicated to studying the human impact of AI and emerging technologies."
-          data-linkedin="https://www.linkedin.com/in/ayesha-afghan-b7579b34b/">
-          <div class="placeholder aspect-square rounded-sm mb-4 relative overflow-hidden">
-            <span class="placeholder-label"><img src="images/headshots/ayesha-a.jpeg"></span>
-            <span class="absolute inset-0 flex items-center justify-center bg-teal-800/80 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 text-white text-xs font-semibold tracking-wide uppercase">
-              View Bio
-            </span>
-          </div>
-          <p class="font-serif font-bold text-teal-800">Ayesha Afghan</p>
-          <p class="text-ink/60 text-sm">Co-Director of Research</p>
-        </button>
-
-        
+        <div class="reveal" data-delay="160">
+          <button type="button" class="person-card group block w-full text-left cursor-pointer"
+            data-name="Ayesha Afghan" data-title="Co-Director of Research"
+            data-bio="I am a student researcher and youth advocate based in New York with interests in law, artificial intelligence, and civic engagement. I have conducted researching that spans various topics from international politics to AI and social interaction. I have also interned with government and judicial offices, exploring how technology shapes policy, access to information, and public life. Through my work with legislators and public officials, I am especially dedicated to studying the human impact of AI and emerging technologies."
+            data-linkedin="https://www.linkedin.com/in/ayesha-afghan-b7579b34b/">
+            <div class="polaroid">
+              <div class="relative aspect-square overflow-hidden rounded-2xl border-[1.5px] border-ink bg-paper-200">
+                <img src="images/headshots/ayesha-a.jpeg" alt="" class="w-full h-full object-cover">
+                <span class="tag tag-sun !text-xs font-display font-semibold leading-none px-3 py-1.5 rounded-full bg-sun text-ink items-center absolute bottom-3 right-3 !hidden md:!inline-flex md:opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity">Read bio</span>
+              </div>
+              <p class="font-display font-bold text-lg leading-tight mt-3">Ayesha Afghan</p>
+              <p class="text-ink/70 text-sm leading-snug mt-1">Co-Director of Research</p>
+            </div>
+          </button>
+        </div>
 
       </div>
     </div>
   </section>
 
+  </main>
 
   <!-- ============ FOOTER ============ -->
-  <footer id="contact" class="bg-teal-800 text-cream-100">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10 pt-16 pb-8">
-      <div class="grid md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-10">
+  <footer id="contact" class="bg-ink text-paper-100 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-12">
+      <div class="grid sm:grid-cols-2 md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-10">
 
         <div>
-          <span class="w-12 h-12 rounded-full text-[0.55rem] leading-none text-center">
-            <img src="images/logo.png" class="w-12 h-12">
-          </span>
-          <p class="mt-4 text-sm text-cream-100/80">Digital literacy &amp; online safety</p>
-          <p class="text-sm text-cream-100/60">Charity ID: 39-3347665</p>
+          <img src="images/logo.png" alt="Frontlines Foundation" class="w-20 h-20">
+          <p class="mt-5 text-paper-100/85">Digital literacy &amp; online safety</p>
+          <p class="text-sm text-paper-100/60 mt-1">Charity ID: 39-3347665</p>
         </div>
 
         <div>
-          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Explore</p>
-          <ul class="space-y-3 text-sm text-cream-100/80">
-            <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
-            <li><a href="who-we-are.html" class="hover:text-white transition-colors">Who We Are</a></li>
-            <li><a href="impact.html" class="hover:text-white transition-colors">Our Impact</a></li>
-            <li><a href="get-involved.html" class="hover:text-white transition-colors">Get Involved</a></li>
+          <p class="font-display font-semibold text-sun mb-4">Explore</p>
+          <ul class="space-y-2.5 text-paper-100/85">
+            <li><a href="index.html" class="hover:text-sun transition-colors">Home</a></li>
+            <li><a href="who-we-are.html" class="hover:text-sun transition-colors">Who We Are</a></li>
+            <li><a href="impact.html" class="hover:text-sun transition-colors">Our Impact</a></li>
+            <li><a href="get-involved.html" class="hover:text-sun transition-colors">Get Involved</a></li>
           </ul>
         </div>
 
         <div>
-          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Programs</p>
-          <ul class="space-y-3 text-sm text-cream-100/80">
-            <li><a href="impact.html#grassroots" class="hover:text-white transition-colors">Grassroots Programming</a></li>
-            <li><a href="impact.html#research" class="hover:text-white transition-colors">Research</a></li>
-            <li><a href="impact.html#policy" class="hover:text-white transition-colors">Policy</a></li>
+          <p class="font-display font-semibold text-sun mb-4">Programs</p>
+          <ul class="space-y-2.5 text-paper-100/85">
+            <li><a href="impact.html#grassroots" class="hover:text-sun transition-colors">Grassroots Programming</a></li>
+            <li><a href="impact.html#research" class="hover:text-sun transition-colors">Research</a></li>
+            <li><a href="impact.html#policy" class="hover:text-sun transition-colors">Policy</a></li>
           </ul>
         </div>
 
-        <div>
-          <p class="text-xs tracking-[0.2em] uppercase text-cream-100/50 font-semibold mb-4">Connect</p>
-          <ul class="space-y-3 text-sm text-cream-100/80">
-            <li><a href="#contact" class="hover:text-white transition-colors">Instagram</a></li>
-            <li><a href="#contact" class="hover:text-white transition-colors">LinkedIn</a></li>
-            <li><a href="#contact" class="hover:text-white transition-colors">Email Us</a></li>
+         <div>
+          <p class="font-display font-semibold text-sun mb-4">Connect</p>
+          <ul class="space-y-2.5 text-paper-100/85">
+            <li><a href="https://www.instagram.com/frontlines.foundation/reels/" class="hover:text-sun transition-colors">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/company/frontliness/home/" class="hover:text-sun transition-colors">LinkedIn</a></li>
+            <li><a href="mailto:frontlineshelp@yahoo.com" class="hover:text-sun transition-colors">Email Us</a></li>
           </ul>
         </div>
 
       </div>
 
-      <div class="border-t border-white/15 mt-12 pt-6 flex flex-col sm:flex-row gap-3 items-center justify-between text-xs text-cream-100/60">
+      <div class="border-t border-paper-100/15 mt-14 pt-6 flex flex-col sm:flex-row gap-3 items-center justify-between text-sm text-paper-100/60">
         <p>&copy; 2026 Frontlines Foundation</p>
-        <div class="flex gap-6">
-          <a href="#" class="hover:text-white transition-colors">Privacy</a>
-          <a href="#" class="hover:text-white transition-colors">Terms</a>
-        </div>
       </div>
     </div>
   </footer>
 
   <!-- ============ PROFILE MODAL ============ -->
   <div id="profile-modal" class="hidden fixed inset-0 z-[100] items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-name">
-    <div class="modal-backdrop absolute inset-0 bg-ink/50 backdrop-blur-sm"></div>
-    <div class="modal-panel relative bg-cream-50 w-full max-w-lg rounded-md shadow-2xl p-8 max-h-[85vh] overflow-y-auto">
-      <button type="button" data-modal-close aria-label="Close" class="absolute top-4 right-4 text-ink/40 hover:text-teal-800 transition-colors">
-        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+    <div class="modal-backdrop absolute inset-0 bg-ink/60 backdrop-blur-sm"></div>
+    <div class="modal-panel relative bg-paper-50 w-full max-w-xl rounded-[1.25rem] border-[1.5px] border-ink shadow-2xl p-7 md:p-9 max-h-[85vh] overflow-y-auto">
+      <button type="button" data-modal-close aria-label="Close" class="absolute top-4 right-4 w-10 h-10 rounded-full border-[1.5px] border-ink bg-paper-50 hover:bg-paper-200 flex items-center justify-center transition-colors">
+        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
           <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
         </svg>
       </button>
 
-      <h3 id="modal-name" data-field="name" class="font-serif font-bold text-teal-800 text-2xl mb-1"></h3>
-      <p data-field="title" class="text-ink/50 text-xs tracking-wide uppercase mb-5"></p>
-      <p data-field="bio" class="text-ink/75 leading-relaxed text-[0.95rem] mb-7"></p>
+      <div class="flex items-center gap-5 mb-6 pr-12">
+        <img data-field="photo" src="" alt="" class="w-20 h-20 rounded-full object-cover border-2 border-ink shrink-0" hidden>
+        <div>
+          <h3 id="modal-name" data-field="name" class="headline text-3xl md:text-4xl"></h3>
+          <p data-field="title" class="font-display font-semibold text-teal-700 mt-1"></p>
+        </div>
+      </div>
+      <p data-field="bio" class="text-ink/85 leading-relaxed mb-7"></p>
 
       <div class="flex flex-wrap gap-3">
-        <a data-field="linkedin" href="#" target="_blank" rel="noopener" class="pill-btn inline-flex items-center gap-2 border border-teal-800/50 text-teal-800 text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-sm hover:bg-teal-800 hover:text-white">
-          <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+        <a data-field="linkedin" href="#" target="_blank" rel="noopener" class="btn btn-sm btn-primary inline-flex items-center gap-2 font-display font-semibold text-[0.9rem] leading-none px-[1.1rem] py-2.5 rounded-full border-[1.5px] transition-colors bg-teal-800 border-teal-800 text-paper-50 hover:bg-teal-900 hover:border-teal-900">
+          <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/>
           </svg>
           LinkedIn

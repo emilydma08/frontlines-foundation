@@ -2,15 +2,17 @@
 // 1) Scroll-triggered reveal animations (several playful variants)
 // 2) Count-up animation for stat numbers
 // 3) Sticky header shadow on scroll
+//    (scribble underlines + highlighter marks draw in via CSS once their
+//    parent reveal element gets .is-visible)
 // 4) Mobile nav toggle
 // 5) Person-card profile modal (Who We Are page)
-// 6) Contact form (no backend — shows an inline confirmation)
+// 6) Contact form (sends to Basin, then shows an inline confirmation)
 
 document.addEventListener('DOMContentLoaded', () => {
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- Scroll reveal (fade-up, slide, tilt, pop, underline…) ---------- */
-  const revealSelector = '.reveal, .reveal-scale, .reveal-left, .reveal-right, .reveal-rotate, .reveal-pop, .reveal-underline';
+  /* ---------- Scroll reveal (fade-up, slide, tilt, pop…) ---------- */
+  const revealSelector = '.reveal, .reveal-left, .reveal-right, .reveal-pop';
   const revealEls = document.querySelectorAll(revealSelector);
 
   /* ---------- Count-up numbers ---------- */
@@ -80,29 +82,13 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* ---------- Header: inset floating pill at top, full-bleed bar on scroll ---------- */
+  /* ---------- Header: soft drop shadow once the page is scrolled ---------- */
   const header = document.getElementById('site-header');
-  const headerInner = document.getElementById('site-header-inner');
-
-  // At the very top: header sits inset from the viewport edges with rounded
-  // corners and a translucent, blurred background (the "floating card" look).
-  const TOP_HEADER_CLASSES = ['pt-3', 'px-3', 'md:pt-4', 'md:px-4'];
-  const TOP_INNER_CLASSES = ['rounded-2xl', 'bg-cream-50/85', 'backdrop-blur-md', 'shadow-sm', 'ring-1', 'ring-ink/10'];
-
-  // Once scrolled: header snaps to a solid, full-width, square-cornered bar.
-  const SCROLLED_HEADER_CLASSES = ['pt-0', 'px-0'];
-  const SCROLLED_INNER_CLASSES = ['rounded-none', 'bg-cream-50/95', 'backdrop-blur', 'shadow-md'];
-
-  const onScroll = () => {
-    if (!header || !headerInner) return;
-    const scrolled = window.scrollY > 8;
-    header.classList.remove(...(scrolled ? TOP_HEADER_CLASSES : SCROLLED_HEADER_CLASSES));
-    header.classList.add(...(scrolled ? SCROLLED_HEADER_CLASSES : TOP_HEADER_CLASSES));
-    headerInner.classList.remove(...(scrolled ? TOP_INNER_CLASSES : SCROLLED_INNER_CLASSES));
-    headerInner.classList.add(...(scrolled ? SCROLLED_INNER_CLASSES : TOP_INNER_CLASSES));
-  };
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  if (header) {
+    const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 40);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
 
   /* ---------- Mobile nav toggle ---------- */
   const menuBtn = document.getElementById('menu-toggle');
@@ -133,6 +119,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const titleEl = modal.querySelector('[data-field="title"]');
     const bioEl = modal.querySelector('[data-field="bio"]');
     const linkedinEl = modal.querySelector('[data-field="linkedin"]');
+    const photoEl = modal.querySelector('[data-field="photo"]');
     const closeBtn = modal.querySelector('[data-modal-close]');
     let lastFocused = null;
     let closeTimer = null;
@@ -144,6 +131,12 @@ document.addEventListener('DOMContentLoaded', () => {
       titleEl.textContent = card.dataset.title || '';
       bioEl.textContent = card.dataset.bio || '';
       linkedinEl.href = card.dataset.linkedin || '#';
+      if (photoEl) {
+        // Reuse the card's headshot; cards without one just hide the photo
+        const cardImg = card.querySelector('img');
+        photoEl.hidden = !cardImg;
+        if (cardImg) photoEl.src = cardImg.src;
+      }
       modal.classList.remove('hidden');
       modal.classList.add('flex');
       document.body.classList.add('overflow-hidden');
@@ -178,17 +171,49 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ---------- Contact form ---------- */
-  // Static site, no backend: submitting just resets the form and shows a
-  // friendly inline confirmation instead of actually sending anything.
+  // Sends the form to Basin (the form's action URL) in the background, then
+  // shows the thank-you message, or an error message if the send fails.
   const contactForm = document.getElementById('contact-form');
   if (contactForm) {
     const successEl = document.getElementById('form-success');
-    contactForm.addEventListener('submit', (e) => {
+    const errorEl = document.getElementById('form-error');
+    const submitBtn = contactForm.querySelector('[type="submit"]');
+
+    const show = (el) => {
+      if (!el) return;
+      el.classList.remove('hidden');
+      requestAnimationFrame(() => el.classList.add('is-visible'));
+    };
+    const hide = (el) => {
+      if (!el) return;
+      el.classList.add('hidden');
+      el.classList.remove('is-visible');
+    };
+
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
-      contactForm.reset();
-      if (successEl) {
-        successEl.classList.remove('hidden');
-        requestAnimationFrame(() => successEl.classList.add('is-visible'));
+      hide(successEl);
+      hide(errorEl);
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.classList.add('opacity-60');
+      }
+      try {
+        const res = await fetch(contactForm.action, {
+          method: 'POST',
+          body: new FormData(contactForm),
+          headers: { Accept: 'application/json' },
+        });
+        if (!res.ok) throw new Error(`Form send failed (${res.status})`);
+        contactForm.reset();
+        show(successEl);
+      } catch (err) {
+        show(errorEl);
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.classList.remove('opacity-60');
+        }
       }
     });
   }
